@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="en" class="motion">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veda Burri portfolio</title>
+<meta name="claude:search" content="A black, gallery-style construction management portfolio website. Thin white frames, corner navigation and full-screen project sections that scroll one by one, each with an image carousel, a written explanation and key figures. An animated globe on the first screen traces the journey from Hyderabad to New York. It resembles a creative studio or architecture firm's work page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#050505;--ink:#f4f4f2;--soft:#a9a9a4;--line:#f4f4f2;--acc:#ff6a13}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-snap-type:y proximity;scroll-padding-top:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+body::before{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;background:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='168' height='168'><g fill='%23fff'><circle cx='14' cy='14' r='1.1' fill-opacity='.16'/><circle cx='14' cy='42' r='1.1' fill-opacity='.16'/><circle cx='14' cy='70' r='1.1' fill-opacity='.16'/><circle cx='14' cy='98' r='1.1' fill-opacity='.16'/><circle cx='14' cy='126' r='1.1' fill-opacity='.16'/><circle cx='14' cy='154' r='1.1' fill-opacity='.16'/><circle cx='42' cy='14' r='1.1' fill-opacity='.16'/><circle cx='42' cy='42' r='1.1' fill-opacity='.16'/><circle cx='42' cy='70' r='1.1' fill-opacity='.16'/><circle cx='42' cy='98' r='1.1' fill-opacity='.16'/><circle cx='42' cy='126' r='1.1' fill-opacity='.16'/><circle cx='42' cy='154' r='1.1' fill-opacity='.16'/><circle cx='70' cy='14' r='1.1' fill-opacity='.16'/><circle cx='70' cy='42' r='1.1' fill-opacity='.16'/><circle cx='70' cy='70' r='1.1' fill-opacity='.16'/><circle cx='70' cy='98' r='1.1' fill-opacity='.16'/><circle cx='70' cy='126' r='1.1' fill-opacity='.16'/><circle cx='70' cy='154' r='1.1' fill-opacity='.16'/><circle cx='98' cy='14' r='1.1' fill-opacity='.16'/><circle cx='98' cy='42' r='1.1' fill-opacity='.16'/><circle cx='98' cy='70' r='1.1' fill-opacity='.16'/><circle cx='98' cy='98' r='1.1' fill-opacity='.16'/><circle cx='98' cy='126' r='1.1' fill-opacity='.16'/><circle cx='98' cy='154' r='1.1' fill-opacity='.16'/><circle cx='126' cy='14' r='1.1' fill-opacity='.16'/><circle cx='126' cy='42' r='1.1' fill-opacity='.16'/><circle cx='126' cy='70' r='1.1' fill-opacity='.16'/><circle cx='126' cy='98' r='1.1' fill-opacity='.16'/><circle cx='126' cy='126' r='1.1' fill-opacity='.16'/><circle cx='126' cy='154' r='1.1' fill-opacity='.16'/><circle cx='154' cy='14' r='1.1' fill-opacity='.16'/><circle cx='154' cy='42' r='1.1' fill-opacity='.16'/><circle cx='154' cy='70' r='1.1' fill-opacity='.16'/><circle cx='154' cy='98' r='1.1' fill-opacity='.16'/><circle cx='154' cy='126' r='1.1' fill-opacity='.16'/><circle cx='154' cy='154' r='1.1' fill-opacity='.16'/><rect x='38' y='94' width='5' height='5' fill-opacity='.14'/><rect x='121' y='37' width='4' height='4' fill-opacity='.11'/><rect x='93' y='149' width='6' height='6' fill='none' stroke='%23fff' stroke-opacity='.12'/><rect x='149' y='121' width='3' height='3' fill-opacity='.13'/></g></svg>") 0 0/168px 168px}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{line-height:1.05;margin:0;font-weight:800}
+.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;font-weight:500}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){:root:not(.motion) *,:root:not(.motion) *::before,:root:not(.motion) *::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.corner{position:fixed;z-index:10;font-size:20px;text-decoration:none;padding:14px 20px;mix-blend-mode:difference;color:#fff}
+.corner:hover{color:var(--acc);mix-blend-mode:normal}
+.tl{top:0;left:0}.tr{top:0;right:0}.bl{bottom:0;left:0;font-family:Manrope,sans-serif;font-weight:800;font-size:26px;letter-spacing:-.02em}.br{bottom:0;right:0}
+@media(max-width:700px){.corner{font-size:15px;padding:12px 14px}.bl{font-size:20px}}
+</style>
+<a class="corner tl mono" href="#work">WORK</a>
+<a class="corner tr mono" href="#about">ABOUT</a>
+<a class="corner bl" href="#top">veda</a>
+<a class="corner br mono" href="#contact">CONTACT</a>
+
+<style>
+.screen{min-height:100vh;min-height:100svh;scroll-snap-align:start;display:flex;align-items:center;justify-content:center;padding:72px max(3vw,16px)}
+.frame{border:5px solid var(--line);width:100%;max-width:1240px}
+.intro .frame{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:clamp(20px,4vw,56px);padding:clamp(24px,5vw,64px)}
+.intro h1{font-size:clamp(38px,6vw,68px);letter-spacing:-.02em}
+.intro .lead{font-size:clamp(17px,1.6vw,19px);color:#dcdcd8;max-width:32em;margin:18px 0 0}
+.intro .role{font-size:18px;font-weight:700;color:var(--acc);margin-top:14px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btns a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:2px solid var(--ink);text-decoration:none;font-weight:700}
+.btns a:hover{background:var(--ink);color:var(--bg)}
+.btns a.main{background:var(--ink);color:var(--bg)}
+.btns a.main:hover{background:var(--acc);border-color:var(--acc)}
+.intro figure{margin:0;background:#f4f1ec;padding:12px}
+.intro figure.me{background:none;padding:0;border:5px solid var(--line);aspect-ratio:4/5;max-height:72vh;overflow:hidden;justify-self:center;width:100%}
+.intro figure.me img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.chev{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);width:44px;height:44px;display:grid;place-items:center}
+.chev svg{width:34px;stroke:var(--ink);fill:none;stroke-width:2.5}
+.intro{position:relative}
+.trip{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:18px;align-items:center;margin-top:26px;border-top:1px solid #333;padding-top:20px}
+.trip canvas{width:100%;aspect-ratio:1;display:block}
+.gwrap{position:relative}
+#gplay{position:absolute;left:50%;bottom:6px;transform:translateX(-50%);background:var(--acc);color:#1a0d04;border:0;font:700 13px Manrope,sans-serif;min-height:36px;padding:0 12px;cursor:pointer;white-space:nowrap}
+#gplay[hidden]{display:none}
+.trip ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.trip li{display:grid;grid-template-columns:14px minmax(0,1fr);gap:0 10px;align-items:start}
+.trip li i{width:12px;height:12px;border-radius:50%;margin-top:5px;border:2px solid var(--ink)}
+.trip li.ny i{background:var(--acc);border-color:var(--acc)}
+.trip b{display:block;font-size:16px;line-height:1.3}.trip span{color:var(--soft);font-size:14px}
+.trip li.arc{display:block;color:var(--acc);font:500 13px "JetBrains Mono",monospace;padding-left:24px}
+@media(max-width:480px){.trip{grid-template-columns:minmax(0,140px) minmax(0,1fr)}}
+@media(max-width:760px){.intro .frame{grid-template-columns:1fr}.intro figure{max-width:360px}}
+</style>
+<header id="top" class="screen intro"><div class="frame">
+  <div>
+    <h1>Veda Samshritha Burri</h1>
+    <p class="role">Construction management · estimating · scheduling</p>
+    <p class="lead">I'm an M.S. Construction Management student at NYU Tandon with an architecture degree and over two years coordinating clients, consultants, construction managers and contractors on projects in Hyderabad, India. Now based in Brooklyn and looking for project engineer and assistant project manager roles.</p>
+    <div class="btns">
+      <a class="main" href="#work">See the projects</a>
+      <a href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <a href="https://www.linkedin.com/in/veda-samshritha" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div class="trip">
+      <div class="gwrap"><canvas id="globe" width="400" height="400" role="img" aria-label="Globe showing a flight path from Hyderabad, India to New York, USA"></canvas></div>
+      <ol>
+        <li><i></i><div><b>Hyderabad, India</b><span>Architect: B.Arch, two years in practice</span></div></li>
+        <li class="arc">~13,000 km</li>
+        <li class="ny"><i></i><div><b>New York, USA</b><span>M.S. Construction Management, NYU Tandon</span></div></li>
+      </ol>
+    </div>
+  </div>
+  <figure class="me"><img src="img/me.jpg" alt="Veda Samshritha Burri" width="677" height="1081"></figure>
+</div>
+<a class="chev" href="#work" aria-label="Scroll to projects"><svg viewBox="0 0 34 20"><path d="M2 2l15 15L32 2"/></svg></a>
+</header>
+
+<style>
+.index{flex-direction:column;align-items:stretch}
+.index .in{max-width:1240px;margin:0 auto;width:100%}
+.index h2{font-size:clamp(32px,5vw,52px);margin-bottom:8px}
+.index p{color:var(--soft);margin:0 0 28px;max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-bottom:30px}
+.gh{font-size:20px;margin:0 0 14px;color:var(--acc)}
+.grid a{text-decoration:none;display:block}
+.grid .th{aspect-ratio:4/3;overflow:hidden;border:3px solid var(--line);background:#111}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.grid a:hover img{transform:scale(1.05)}
+.grid b{display:block;margin-top:10px;font-size:17px;line-height:1.25}
+.grid span{color:var(--soft);font-size:14px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="work" class="screen index"><div class="in">
+  <h2>Work</h2>
+  <p>Construction management projects from my NYU graduate coursework, estimates and BOQs, architecture projects from my degree, competitions and practice, and interiors work. Pick one, or keep scrolling to go through them one by one.</p>
+  <h3 class="gh">Construction management</h3>
+  <div class="grid">
+    <a href="#helmsley"><div class="th"><img src="img/helmsley-rooftop.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><b>Helmsley Building adaptive reuse</b><span>Project Manager</span></a>
+    <a href="#creedmoor"><div class="th"><img src="img/cr-project.jpg" alt="" loading="lazy" style="object-position:72% 50%"></div><b>Creedmoor cost estimate</b><span>Team 3 Project Manager</span></a>
+    <a href="#vsf"><div class="th"><img src="img/vsf-critical.jpg" alt="" loading="lazy" style="object-position:20% 30%"></div><b>Vehicle Storage Facility schedule</b><span>Primavera P6 · integration lead</span></a>
+    <a href="#schedule"><div class="th"><img src="img/p6-gantt.jpg" alt="" loading="lazy" style="object-position:30% 30%"></div><b>Two-story building schedule</b><span>Primavera P6</span></a>
+  </div>
+  <h3 class="gh">Estimating &amp; BOQs</h3>
+  <div class="grid">
+    <a href="#creedmoor"><div class="th"><img src="img/cr-total.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><b>Creedmoor estimate</b><span>NYU · see Construction management</span></a>
+    <a href="#est-unity"><div class="th"><img src="img/um-render.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><b>Unity Mall cost estimate</b><span>~$19.6M · Finger 6</span></a>
+    <a href="#est-secretariat"><div class="th"><img src="img/est-aps-render.jpg" alt="" loading="lazy" style="object-position:60% 60%"></div><b>AP Secretariat furniture BOQ</b><span>~$930K FF&amp;E · Finger 6</span></a>
+    <a href="#est-police"><div class="th"><img src="img/est-ptc-2.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><b>Police Training Center options</b><span>Brick vs. RCC · Finger 6</span></a>
+    <a href="#est-stree"><div class="th"><img src="img/est-sh-render.jpg" alt="" loading="lazy" style="object-position:60% 60%"></div><b>Sthree Hub phased BOQ</b><span>~$6.7M · Finger 6</span></a>
+    <a href="#est-rekha"><div class="th"><img src="img/nd-rk-4.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><b>Rekha Residence budget</b><span>$325K · Nandu</span></a>
+    <a href="#est-hvac"><div class="th"><img src="img/nd-rk-rcp.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><b>HVAC bid comparison</b><span>−13% · Nandu</span></a>
+    <a href="#est-sandesh"><div class="th"><img src="img/nd-sd-1.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><b>Sandesh electrical estimate</b><span>$85K · Nandu</span></a>
+    <a href="#est-krishna"><div class="th"><img src="img/fl-kr-plan.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><b>Krishna Residence schedule</b><span>4-month plan · Independent Practice</span></a>
+  </div>
+  <h3 class="gh">Architecture</h3>
+  <div class="grid">
+    <a href="#thesis"><div class="th"><img src="img/thesis-poster.jpg" alt="" loading="lazy"></div><b>Hastha Shilpa Kala Graamam</b><span>B.Arch thesis · walkthrough video</span></a>
+    <a href="#mixeduse"><div class="th"><img src="img/mx-zones.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><b>Mixed-use complex, Bangalore</b><span>Nandu Associates</span></a>
+    <a href="#sandesh"><div class="th"><img src="img/nd-sd-1.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><b>Sandesh Residence</b><span>Nandu Associates</span></a>
+    <a href="#honeycomb"><div class="th"><img src="img/nd-hc-1.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><b>Honeycomb Villa</b><span>Nandu Associates</span></a>
+    <a href="#villagreens"><div class="th"><img src="img/nd-vg-1.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><b>Villa Greens</b><span>Nandu Associates</span></a>
+    <a href="#sanjana"><div class="th"><img src="img/nd-sj-str1.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><b>Sanjana Residence</b><span>Nandu Associates</span></a>
+    <a href="#ssk"><div class="th"><img src="img/fl-ssk-render.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><b>SSK Printers facility</b><span>Independent Practice</span></a>
+    <a href="#wraparound"><div class="th"><img src="img/fl-wa-elev1.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><b>Wrap-around apartments</b><span>Independent Practice</span></a>
+    <a href="#unitymall"><div class="th"><img src="img/um-render.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><b>Unity Mall, Visakhapatnam</b><span>Finger 6 Architects</span></a>
+    <a href="#apcob"><div class="th"><img src="img/ap-render.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><b>APCOB Training Centre, Kadapa</b><span>Finger 6 Architects</span></a>
+    <a href="#eco"><div class="th"><img src="img/eco-section.jpg" alt="" loading="lazy" style="object-position:55% 50%"></div><b>Eco 2.0</b><span>Winner, G-Sen Trophy</span></a>
+    <a href="#oasis"><div class="th"><img src="img/msl-board.jpg" alt="" loading="lazy" style="object-position:60% 50%"></div><b>Bio-Integrated Oasis</b><span>Finalist, landscape trophy</span></a>
+    <a href="#otherwork"><div class="th"><img src="img/nd-cm-final.jpg" alt="" loading="lazy" style="object-position:50% 38%"></div><b>Miscellaneous</b><span>Memorial · models · competition</span></a>
+  </div>
+  <h3 class="gh">Interiors</h3>
+  <div class="grid">
+    <a href="#saffron"><div class="th"><img src="img/nd-ss-1.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><b>Saffron Soul café</b><span>Nandu Associates</span></a>
+    <a href="#rekha"><div class="th"><img src="img/nd-rk-3.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><b>Rekha Residence</b><span>Nandu Associates</span></a>
+    <a href="#krishna"><div class="th"><img src="img/nd-kr-1.jpg" alt="" loading="lazy" style="object-position:50% 40%"></div><b>Krishna Residence</b><span>Independent Practice</span></a>
+    <a href="#peeka"><div class="th"><img src="img/fl-pk-sheet.jpg" alt="" loading="lazy" style="object-position:20% 50%"></div><b>Peeka boutique</b><span>Independent Practice</span></a>
+    <a href="#hospitality"><div class="th"><img src="img/nd-av-bar.jpg" alt="" loading="lazy" style="object-position:50% 30%"></div><b>Hospitality design work</b><span>Nandu Associates</span></a>
+    <a href="#int-kurnool"><div class="th"><img src="img/int-kurnool.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><b>Kurnool Collectorate auditorium</b><span>Finger 6 Architects</span></a>
+    <a href="#int-surya"><div class="th"><img src="img/int-surya.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><b>Surya Hospital residence</b><span>Finger 6 Architects</span></a>
+    <a href="#int-govardhan"><div class="th"><img src="img/int-gov-3.jpg" alt="" loading="lazy" style="object-position:50% 50%"></div><b>Govardhan Residence</b><span>Finger 6 Architects</span></a>
+  </div>
+</div></section>
+
+<style>
+.proj{border-top:5px solid var(--line)}
+.proj .in{max-width:1240px;width:100%;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.count{color:var(--soft);font-size:14px;margin-bottom:10px}
+.proj h2{font-size:clamp(30px,4vw,46px);letter-spacing:-.01em}
+.meta{color:var(--acc);font-weight:700;margin:12px 0 4px}
+.sub{color:var(--soft);font-size:15px;margin:0 0 14px}
+.proj h3{font-size:15px;font-weight:700;color:var(--soft);margin:18px 0 4px}
+.proj p.t{margin:0;max-width:62ch}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px;border-top:1px solid #333;padding-top:16px}
+.nums strong{display:block;font-size:clamp(24px,2.6vw,32px);font-weight:800;line-height:1.1}
+.nums span{font-size:13px;color:var(--soft)}
+.more{display:inline-flex;align-items:center;min-height:44px;margin-top:14px;font-weight:700;text-decoration-thickness:2px;text-underline-offset:4px}
+.more:hover{color:var(--acc)}
+.gal{border:5px solid var(--line);background:#fff;position:relative}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.track figure{flex:0 0 100%;scroll-snap-align:start;margin:0;aspect-ratio:16/11;display:flex;align-items:center;justify-content:center;background:#f4f1ec}
+.track img{max-height:100%;width:100%;height:100%;object-fit:contain}
+.gbar{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--bg);border-top:5px solid var(--line);padding:4px 6px}
+.gbar button{background:none;border:0;color:var(--ink);font:500 15px "JetBrains Mono",monospace;min-width:44px;min-height:44px;cursor:pointer}
+.gbar button:hover{color:var(--acc)}
+.gbar output{font-size:14px;color:var(--soft);text-align:center;flex:1}
+@media(max-width:860px){.proj .in{grid-template-columns:1fr}.nums{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:420px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+
+<section id="helmsley" class="screen proj"><div class="in">
+  <div class="gal" data-g>
+    <div class="track">
+      <figure data-c="Rooftop restaurant and bar"><img src="img/helmsley-rooftop.jpg" alt="Render of the rooftop restaurant with Manhattan views" loading="lazy"></figure>
+      <figure data-c="The building: 230 Park Avenue"><img src="img/helmsley-axo.jpg" alt="Axonometric drawing of the Helmsley Building" loading="lazy"></figure>
+      <figure data-c="Vertical stacking of uses"><img src="img/helmsley-stack.jpg" alt="Stacking diagram from museums and retail at the base to hotel floors and a rooftop restaurant" loading="lazy"></figure>
+      <figure data-c="Retail and public hall"><img src="img/helmsley-retail.jpg" alt="Render of the retail level" loading="lazy"></figure>
+    </div>
+    <div class="gbar"><button type="button" data-p aria-label="Previous image">&larr;</button><output></output><button type="button" data-n aria-label="Next image">&rarr;</button></div>
+  </div>
+  <div>
+    <div class="count mono">Construction management · 1 of 4</div>
+    <h2>Helmsley Building adaptive reuse</h2>
+    <p class="meta">Project Manager and cost lead, 8-member team</p>
+    <p class="sub">NYU Tandon, project management course · Sep – Dec 2026 · New York, NY</p>
+    <h3>The project</h3>
+    <p class="t">A "vertical city" inside 230 Park Avenue, the 1.4M SF landmark beside Grand Central: retail, flexible workspace, a 644-room hotel, meeting space and museums, all behind the protected landmark exterior.</p>
+    <h3>What I did</h3>
+    <p class="t">I led the team and coordinated the forensic, risk, schedule and LEED Platinum workstreams. As cost lead I priced the Phase 1 lump sum line by line, wrote the market and business plan, owned the final report and produced the project video.</p>
+    <div class="nums"><div><strong>$25.0M</strong><span>Phase 1 lump sum</span></div><div><strong>~$401M</strong><span>full program</span></div><div><strong>12.2%</strong><span>owner IRR, NPV +$72M</span></div></div>
+    <a class="more" href="https://drive.google.com/file/d/1fMlftrr07YTcl1eUsT1r9kle_GNmEweQ/view" target="_blank" rel="noopener">Watch the project video &rarr;</a>
+  </div>
+</div></section>
+
+<section id="creedmoor" class="screen proj"><div class="in">
+  <div class="gal" data-g>
+    <div class="track">
+      <figure data-c="The site: a residence in Queens"><img src="img/cr-project.jpg" alt="Slide describing the one-story transitional residence" loading="lazy"></figure>
+      <figure data-c="Team 3 estimate summary"><img src="img/cr-total.jpg" alt="Slide with Team 3 totals" loading="lazy"></figure>
+      <figure data-c="Combined budget of all five teams"><img src="img/cr-budget.jpg" alt="Slide with the combined budget of about 16.13 million dollars" loading="lazy"></figure>
+      <figure data-c="Quantity takeoffs in CostX"><img src="img/cr-costx.jpg" alt="Slide showing takeoffs measured in CostX" loading="lazy"></figure>
+    </div>
+    <div class="gbar"><button type="button" data-p aria-label="Previous image">&larr;</button><output></output><button type="button" data-n aria-label="Next image">&rarr;</button></div>
+  </div>
+  <div>
+    <div class="count mono">Construction management · 2 of 4</div>
+    <h2>Creedmoor Transitional Residence cost estimate</h2>
+    <p class="meta">Team 3 Project Manager · estimate compiler</p>
+    <p class="sub">NYU Tandon, cost estimating course · Sep – Dec 2026</p>
+    <h3>The project</h3>
+    <p class="t">A bid-level estimate for a 13,465 GSF New York State OGS residence at prevailing wage, split between five student teams.</p>
+    <h3>What I did</h3>
+    <p class="t">I led Team 3 on Divisions 01 and 10–14 and priced Division 01 general conditions for the full contract plus Division 10 specialties. I then compiled all five teams' estimates into one budget and flagged 13 gaps, double counts and markup mismatches between teams so they could be resolved.</p>
+    <div class="nums"><div><strong>$2.22M</strong><span>Team 3 bid total</span></div><div><strong>$1.18M</strong><span>Div 01 direct cost</span></div><div><strong>$16.1M</strong><span>combined budget</span></div></div>
+  </div>
+</div></section>
+
+<section id="vsf" class="screen proj"><div class="in">
+  <div class="gal" data-g>
+    <div class="track">
+      <figure data-c="Critical path in P6, sorted by date"><img src="img/vsf-critical.jpg" alt="Primavera P6 print of the 39-activity critical path sorted by start date" loading="lazy"></figure>
+      <figure data-c="Site plan: what is in our scope"><img src="img/vsf-site.jpg" alt="Presentation slide with the site plan and scope areas highlighted" loading="lazy"></figure>
+      <figure data-c="WBS overview in P6"><img src="img/vsf-wbs.jpg" alt="Primavera P6 view of the work breakdown structure" loading="lazy"></figure>
+      <figure data-c="The critical path, step by step"><img src="img/vsf-path.jpg" alt="Presentation slide walking through the critical path" loading="lazy"></figure>
+    </div>
+    <div class="gbar"><button type="button" data-p aria-label="Previous image">&larr;</button><output></output><button type="button" data-n aria-label="Next image">&rarr;</button></div>
+  </div>
+  <div>
+    <div class="count mono">Construction management · 3 of 4</div>
+    <h2>Vehicle Storage Facility CPM schedule</h2>
+    <p class="meta">Integration and milestones lead, 4-member team · Primavera P6</p>
+    <p class="sub">NYU Tandon, construction scheduling final project · Sep – Dec 2026 · Worcester County, MD</p>
+    <h3>The project</h3>
+    <p class="t">A baseline CPM schedule for a 12,275 SF pole-built vehicle storage building, a fire pump house and a 90,000-gallon sprinkler tank at a county fire training center, from contract award to final completion in December 2027.</p>
+    <h3>What I did</h3>
+    <p class="t">I owned the milestones and pulled the four area schedules into one P6 file, checked dates and float after each run, and traced the critical path, which is driven by the utility transformer's 80-day lead time. I presented the opening, the risks and the 10-day weather contingency, and the close.</p>
+    <div class="nums"><div><strong>507</strong><span>activities, 823 relationships</span></div><div><strong>223</strong><span>workdays, NTP to final</span></div><div><strong>39</strong><span>critical activities</span></div></div>
+  </div>
+</div></section>
+
+<section id="schedule" class="screen proj"><div class="in">
+  <div class="gal" data-g>
+    <div class="track">
+      <figure data-c="Gantt chart, all activities by WBS" style="aspect-ratio:auto"><img src="img/p6-gantt.jpg" alt="Primavera P6 Gantt chart of the two-story building schedule" loading="lazy"></figure>
+    </div>
+    <div class="gbar"><button type="button" data-p aria-label="Previous image">&larr;</button><output></output><button type="button" data-n aria-label="Next image">&rarr;</button></div>
+  </div>
+  <div>
+    <div class="count mono">Construction management · 4 of 4</div>
+    <h2>Two-story building schedule</h2>
+    <p class="meta">Scheduler, Primavera P6</p>
+    <p class="sub">NYU Tandon, construction scheduling course · Sep – Dec 2026</p>
+    <h3>The project</h3>
+    <p class="t">A CPM schedule for a two-story steel-frame and CMU building with a basement, from contract award to project completion.</p>
+    <h3>What I did</h3>
+    <p class="t">I built the schedule in Primavera P6: WBS, activity codes, logic relationships and a holiday calendar, then identified the critical path.</p>
+    <div class="nums"><div><strong>146</strong><span>workdays</span></div><div><strong>50</strong><span>activities, 68 relationships</span></div><div><strong>22</strong><span>critical activities</span></div></div>
+  </div>
+</div></section>
+
+<section id="estimating" class="band"><div class="in"><h2>Estimating &amp; BOQs</h2><p>Cost estimates, BOQs and bid comparisons from Finger 6 Architects (public projects in Andhra Pradesh) and Nandu Associates (private residences in Hyderabad). Each is summarized in US dollars, with original rupee figures alongside.</p></div></section>
+
+<style>
+.board{background:#f4f1ec;color:#141414;border:5px solid var(--line);padding:clamp(16px,2.4vw,28px)}
+.board p{margin:0}
+.bk{font-size:14px;font-weight:700;color:#5b5b55}
+.bbig{font-size:clamp(36px,5vw,56px);font-weight:800;line-height:1.05;margin-top:4px!important;color:#111}
+.bsub{color:#4a4a45;font-size:15px;margin:4px 0 16px!important}
+.bh{font-size:14px;font-weight:700;color:#5b5b55;margin:18px 0 8px!important;border-top:1px solid #d6d1c6;padding-top:12px}
+.stack{display:flex;height:22px;gap:2px}
+.stack i{display:block;height:100%}
+.leg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 16px;margin-top:10px;font-size:13px}
+.leg div{display:grid;grid-template-columns:12px minmax(0,1fr);gap:0 8px;align-items:start}
+.leg i{width:12px;height:12px;margin-top:3px;grid-row:span 2}
+.leg b{font-weight:700;line-height:1.3}.leg span{color:#5b5b55}
+.brow{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,6.5em);gap:10px;align-items:center;padding:5px 0;font-size:13px}
+.blab b{display:block;line-height:1.25}.blab span{color:#6b6b65}
+.btrk{background:#e4dfd3;height:14px}.btrk i{display:block;height:100%;background:#1f4e8c}
+.bval{text-align:right}.bval b{display:block;font-size:14px}.bval span{color:#6b6b65;font-size:12px}
+.drv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.drv strong{display:block;font-size:24px;font-weight:800;color:#1f4e8c}
+.drv span{font-size:13px;color:#4a4a45;line-height:1.35;display:block}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:end}
+.colbar{height:250px;display:flex;flex-direction:column;justify-content:flex-end;gap:2px}
+.colbar i{display:flex;align-items:center;justify-content:center;color:#fff;text-align:center;min-height:28px}
+.colbar em{font-style:normal;font-size:12px;line-height:1.25;font-weight:700}
+.colbar i:first-child em{color:#141414}
+.col>b{display:block;margin-top:8px;font-size:16px}.col>span{display:block;font-size:13px;color:#4a4a45}
+.bsrc{font-size:12px;color:#6b6b65;margin-top:18px!important;border-top:1px solid #d6d1c6;padding-top:10px}
+.bsrc a{color:#1f4e8c;font-weight:700}
+@media(max-width:520px){.brow{grid-template-columns:minmax(0,1fr) minmax(0,6em)}.btrk{grid-column:1/-1;grid-row:2}.drv{grid-template-columns:1fr}.leg{grid-template-columns:1fr}.colbar{height:200px}}
+</style>
+<section id="est-unity" class="screen proj"><div class="in">
+  <div class="board">
+    <p class="bk">Cost estimate summary</p>
+    <p class="bbig">$19.6M</p>
+    <p class="bsub">total project cost (₹172.37 cr), Unity Mall, Visakhapatnam</p>
+<div class="stack"><i style="width:0.67%;background:#9aa3ab" title="Site clearance"></i><i style="width:33.24%;background:#1f4e8c" title="Civil works"></i><i style="width:19.09%;background:#3f8fd2" title="Services"></i><i style="width:28.01%;background:#4c9a6a" title="Site development"></i><i style="width:18.63%;background:#e3a72f" title="Contingencies, consultancy, taxes (23%)"></i><i style="width:0.35%;background:#c8643b" title="Unforeseen"></i></div><div class="leg"><div><i style="background:#9aa3ab"></i><b>Site clearance</b><span>$131K · <1%</span></div><div><i style="background:#1f4e8c"></i><b>Civil works</b><span>$6.51M · 33%</span></div><div><i style="background:#3f8fd2"></i><b>Services</b><span>$3.74M · 19%</span></div><div><i style="background:#4c9a6a"></i><b>Site development</b><span>$5.49M · 28%</span></div><div><i style="background:#e3a72f"></i><b>Contingencies, consultancy, taxes (23%)</b><span>$3.65M · 19%</span></div><div><i style="background:#c8643b"></i><b>Unforeseen</b><span>$68K · <1%</span></div></div><p class="bh">Inside civil works: where the money goes</p><div class="brow"><div class="blab"><b>Parking: ground, G+1, G+2</b><span>99,000 sft</span></div><div class="btrk"><i style="width:100.0%"></i></div><div class="bval"><b>$3.19M</b><span>₹28.05 cr</span></div></div><div class="brow"><div class="blab"><b>Retail, museum and admin levels 1–4</b><span>49,836 sft</span></div><div class="btrk"><i style="width:53.3%"></i></div><div class="bval"><b>$1.70M</b><span>₹14.95 cr</span></div></div><div class="brow"><div class="blab"><b>Auditorium, level 5</b><span>21,721 sft</span></div><div class="btrk"><i style="width:24.0%"></i></div><div class="bval"><b>$765K</b><span>₹6.73 cr</span></div></div><div class="brow"><div class="blab"><b>Craft and food stalls</b><span>20,840 sft</span></div><div class="btrk"><i style="width:16.3%"></i></div><div class="bval"><b>$521K</b><span>₹4.58 cr</span></div></div><div class="brow"><div class="blab"><b>Open-air theatre, ramp, plaza, play area</b><span>13,810 sft</span></div><div class="btrk"><i style="width:10.6%"></i></div><div class="bval"><b>$339K</b><span>₹2.98 cr</span></div></div>
+    <p class="bsrc">Converted at about ₹88 per US$. Original sheets: <a href="img/est-um-1.jpg" target="_blank" rel="noopener">civil</a> · <a href="img/est-um-2.jpg" target="_blank" rel="noopener">services and totals</a> · <a href="img/est-um-areas.jpg" target="_blank" rel="noopener">area statements</a></p>
+  </div>
+  <div>
+    <div class="count mono">Estimating · 1 of 8</div>
+    <h2>Unity Mall cost estimate</h2>
+    <p class="meta">Finger 6 Architects · Architectural Intern, Cost Estimating</p>
+    <p class="sub">Visakhapatnam, Andhra Pradesh · Jul 2023 – Jan 2024</p>
+    <h3>The job</h3>
+    <p class="t">A full project cost estimate for Unity Mall, a public mall for GI-tagged products on Beach Road, Visakhapatnam.</p>
+    <h3>How I built it</h3>
+    <p class="t">I started from area statements for each floor and zone, then priced four divisions by area and rate: site clearance, civil works floor by floor, services (water, electrical, fire fighting, HVAC, interiors) and site development. Contingencies, consultancy and taxes were added on top to reach the total project cost.</p>
+    <div class="nums"><div><strong>~$19.6M</strong><span>total project cost</span></div><div><strong>~170,000</strong><span>SF of building</span></div><div><strong>4</strong><span>cost divisions</span></div></div>
+  </div>
+</div></section>
+
+<section id="est-secretariat" class="screen proj"><div class="in">
+  <div class="board">
+    <p class="bk">Furniture BOQ by department</p>
+    <p class="bbig">$933K</p>
+    <p class="bsub">total FF&amp;E across 7 departments (₹8.21 cr)</p>
+<div class="brow"><div class="blab"><b>A5 · Finance</b></div><div class="btrk"><i style="width:100.0%"></i></div><div class="bval"><b>$188K</b><span>₹1.66 cr</span></div></div><div class="brow"><div class="blab"><b>A4 · General Administration</b></div><div class="btrk"><i style="width:91.0%"></i></div><div class="bval"><b>$171K</b><span>₹1.51 cr</span></div></div><div class="brow"><div class="blab"><b>A7 · Revenue, Disaster Mgmt</b></div><div class="btrk"><i style="width:83.4%"></i></div><div class="bval"><b>$157K</b><span>₹1.38 cr</span></div></div><div class="brow"><div class="blab"><b>B3 · Social &amp; Tribal Welfare, WD&amp;CW</b></div><div class="btrk"><i style="width:73.2%"></i></div><div class="bval"><b>$138K</b><span>₹1.21 cr</span></div></div><div class="brow"><div class="blab"><b>A6 · Industries, BC Welfare</b></div><div class="btrk"><i style="width:70.1%"></i></div><div class="bval"><b>$132K</b><span>₹1.16 cr</span></div></div><div class="brow"><div class="blab"><b>B7 · Municipal Admin &amp; Urban Dev</b></div><div class="btrk"><i style="width:41.9%"></i></div><div class="bval"><b>$79K</b><span>₹69.5 L</span></div></div><div class="brow"><div class="blab"><b>B6 · Law</b></div><div class="btrk"><i style="width:35.8%"></i></div><div class="bval"><b>$67K</b><span>₹59.3 L</span></div></div><p class="bh">Biggest cost drivers</p><div class="drv"><div><strong>435</strong><span>common chairs at ₹11,320 = ₹49.2 L, Finance alone</span></div><div><strong>150</strong><span>workstations at ₹20,600 = ₹30.9 L</span></div><div><strong>17</strong><span>conference tables at ₹2 L each, per department</span></div></div>
+    <p class="bsrc">Converted at about ₹88 per US$. Original sheets: <a href="img/est-aps-boq.jpg" target="_blank" rel="noopener">BOQ sample</a> · <a href="img/est-aps-areas.jpg" target="_blank" rel="noopener">area statement</a> · <a href="img/est-aps-depts.jpg" target="_blank" rel="noopener">departments</a></p>
+  </div>
+  <div>
+    <div class="count mono">Estimating · 2 of 8</div>
+    <h2>AP Secretariat furniture BOQ</h2>
+    <p class="meta">Finger 6 Architects · area statements, BOQ, specifications</p>
+    <p class="sub">Millennium Towers, Visakhapatnam</p>
+    <h3>The job</h3>
+    <p class="t">Fitting out government departments of the AP Secretariat in existing office towers.</p>
+    <h3>What I did</h3>
+    <p class="t">I prepared area statements and space allocation for each tower and floor, mapped every department's needs (secretary chambers, sections, staff seating), then built department-by-department furniture BOQs with quantities, rates and specifications.</p>
+    <div class="nums"><div><strong>~$930K</strong><span>FF&amp;E BOQ</span></div><div><strong>7</strong><span>floors planned</span></div><div><strong>15+</strong><span>departments</span></div></div>
+  </div>
+</div></section>
+
+<section id="est-police" class="screen proj"><div class="in">
+  <div class="board">
+    <p class="bk">Construction option comparison</p>
+    <p class="bbig">+$251K</p>
+    <p class="bsub">more for RCC than brick (25% higher), same 24,017 sft: 10,009 academic + 14,008 hostel</p>
+<div class="cols"><div class="col"><div class="colbar"><i style="height:27.9%;background:#e3a72f"><em>Taxes<br>$350K</em></i><i style="height:30.4%;background:#3f8fd2"><em>Hostel block<br>$382K</em></i><i style="height:21.7%;background:#1f4e8c"><em>Academic block<br>$273K</em></i></div><b>Brick with GI roofing</b><span>₹2,400/sft · total $1.00M</span><span>₹8.84 cr</span></div><div class="col"><div class="colbar"><i style="height:34.8%;background:#e3a72f"><em>Taxes<br>$437K</em></i><i style="height:38.0%;background:#3f8fd2"><em>Hostel block<br>$478K</em></i><i style="height:27.2%;background:#1f4e8c"><em>Academic block<br>$341K</em></i></div><b>RCC</b><span>₹3,000/sft · total $1.26M</span><span>₹11.05 cr</span></div></div><p class="bh">Priced separately for either option</p><div class="brow"><div class="blab"><b>Compound wall (fencing only)</b></div><div class="btrk"><i style="width:100.0%"></i></div><div class="bval"><b>$114K</b><span>₹1.00 cr</span></div></div><div class="brow"><div class="blab"><b>Sports facilities</b></div><div class="btrk"><i style="width:50.0%"></i></div><div class="bval"><b>$57K</b><span>₹50.0 L</span></div></div><div class="brow"><div class="blab"><b>Internal roads</b></div><div class="btrk"><i style="width:50.0%"></i></div><div class="bval"><b>$57K</b><span>₹50.0 L</span></div></div>
+    <p class="bsrc">Converted at about ₹88 per US$. Original sheets: <a href="img/est-ptc-2.jpg" target="_blank" rel="noopener">options</a> · <a href="img/est-ptc-1.jpg" target="_blank" rel="noopener">areas</a></p>
+  </div>
+  <div>
+    <div class="count mono">Estimating · 3 of 8</div>
+    <h2>Police Training Center options study</h2>
+    <p class="meta">Finger 6 Architects · cost options for the client</p>
+    <p class="sub">Academic block and hostel · 40-acre site</p>
+    <h3>The job</h3>
+    <p class="t">The client needed to choose a construction system for a new academic block and hostel before design moved forward.</p>
+    <h3>What I did</h3>
+    <p class="t">I worked out existing and proposed areas for both blocks, then priced two options on the same 24,000 SF: brick work with GI roofing, and RCC. With taxes, the brick option came to about $1.0M and RCC to about $1.3M, with compound wall, sports and internal roads priced separately.</p>
+    <div class="nums"><div><strong>24,000</strong><span>SF, two blocks</span></div><div><strong>~$1.0M</strong><span>brick with GI roof</span></div><div><strong>~$1.3M</strong><span>RCC</span></div></div>
+  </div>
+</div></section>
+
+<section id="est-stree" class="screen proj"><div class="in">
+  <div class="board">
+    <p class="bk">Phased BOQ</p>
+    <p class="bbig">$6.72M</p>
+    <p class="bsub">three phases, about 206,000 sft (₹59.12 cr)</p>
+<div class="brow"><div class="blab"><b>Phase 1 · basement to 2nd floor</b><span>104,380 sft</span></div><div class="btrk"><i style="width:100.0%"></i></div><div class="bval"><b>$3.50M</b><span>₹30.79 cr</span></div></div><div class="brow"><div class="blab"><b>Phase 2 · 3rd to 6th floor</b><span>31,893 sft</span></div><div class="btrk"><i style="width:38.4%"></i></div><div class="bval"><b>$1.34M</b><span>₹11.83 cr</span></div></div><div class="brow"><div class="blab"><b>Phase 3 · ground to 6th floor</b><span>69,935 sft</span></div><div class="btrk"><i style="width:53.6%"></i></div><div class="bval"><b>$1.88M</b><span>₹16.50 cr</span></div></div><p class="bh">Rates used</p><div class="drv"><div><strong>₹2,400</strong><span>per sft civil, architectural and services</span></div><div><strong>₹1,800</strong><span>per sft interiors, added on fitted floors</span></div><div><strong>₹1,300</strong><span>per sft basement</span></div></div>
+    <p class="bsrc">Converted at about ₹88 per US$. Original sheets: <a href="img/est-sh-boq.jpg" target="_blank" rel="noopener">phase 1 sheet</a> · <a href="img/est-sh-render.jpg" target="_blank" rel="noopener">render</a> · <a href="img/est-sh-renders.jpg" target="_blank" rel="noopener">renders</a></p>
+  </div>
+  <div>
+    <div class="count mono">Estimating · 4 of 8</div>
+    <h2>Sthree Hub phased BOQ</h2>
+    <p class="meta">Finger 6 Architects · presentation, BOQ, entrance arch</p>
+    <p class="sub">Pendurthy, Visakhapatnam</p>
+    <h3>The job</h3>
+    <p class="t">A women's empowerment hub with offices, training and handloom facilities, accommodation, dining and commercial space.</p>
+    <h3>What I did</h3>
+    <p class="t">I worked on the presentation and the BOQ: three construction phases priced floor by floor, from built-up area times per-square-foot rates for civil, architectural and services work, plus interiors on fitted floors.</p>
+  </div>
+</div></section>
+
+<style>
+.band{border-top:5px solid var(--line);padding:clamp(56px,9vw,120px) max(5vw,16px);scroll-snap-align:start}
+.band .in{max-width:1240px;margin:0 auto}
+.band h2{font-size:clamp(40px,7vw,80px);letter-spacing:-.02em}
+.band p{color:var(--soft);max-width:56ch;margin:14px 0 0;font-size:18px}
+</style>
+<section id="est-rekha" class="screen proj"><div class="in">
+  <div class="board">
+    <p class="bk">Interior and MEP budget</p>
+    <p class="bbig">$325K</p>
+    <p class="bsub">all packages with 18% GST (₹2.86 cr), Rekha Residence</p>
+<div class="brow"><div class="blab"><b>Kitchen and wardrobes</b></div><div class="btrk"><i style="width:100.0%"></i></div><div class="bval"><b>$75K</b><span>₹65.8 L</span></div></div><div class="brow"><div class="blab"><b>Lighting</b></div><div class="btrk"><i style="width:95.4%"></i></div><div class="bval"><b>$71K</b><span>₹62.8 L</span></div></div><div class="brow"><div class="blab"><b>Carpentry</b></div><div class="btrk"><i style="width:61.1%"></i></div><div class="bval"><b>$46K</b><span>₹40.2 L</span></div></div><div class="brow"><div class="blab"><b>Doors and veneer</b></div><div class="btrk"><i style="width:51.5%"></i></div><div class="bval"><b>$38K</b><span>₹33.9 L</span></div></div><div class="brow"><div class="blab"><b>HVAC</b></div><div class="btrk"><i style="width:35.5%"></i></div><div class="bval"><b>$27K</b><span>₹23.4 L</span></div></div><div class="brow"><div class="blab"><b>Plumbing works</b></div><div class="btrk"><i style="width:19.6%"></i></div><div class="bval"><b>$15K</b><span>₹12.9 L</span></div></div><div class="brow"><div class="blab"><b>Structural works</b></div><div class="btrk"><i style="width:5.1%"></i></div><div class="bval"><b>$4K</b><span>₹3.3 L</span></div></div><p class="bh">How it came together</p><div class="drv"><div><strong>7</strong><span>packages priced from vendor BOQs and quotes</span></div><div><strong>18%</strong><span>GST added: ₹43.6 L</span></div><div><strong>7</strong><span>packages still awaiting quotes, tracked as open</span></div></div>
+    <p class="bsrc">Converted at about ₹88 per US$. Original sheets: <a href="img/nd-rk-tboq.jpg" target="_blank" rel="noopener">toilet BOQ sheet</a> · <a href="img/nd-rk-rcp.jpg" target="_blank" rel="noopener">RCP</a></p>
+  </div>
+  <div>
+    <div class="count mono">Estimating · 5 of 8</div>
+    <h2>Rekha Residence interior budget</h2>
+    <p class="meta">Nandu Associates · package BOQs and budget summary</p>
+    <p class="sub">Hyderabad · Dec 2024</p>
+    <h3>The job</h3>
+    <p class="t">Putting a single budget on a full interior and MEP fit-out so the client could approve packages and release work orders.</p>
+    <h3>What I did</h3>
+    <p class="t">I prepared package BOQs from the drawings (kitchen and wardrobes, doors, lighting, carpentry, plumbing, structural, HVAC), collected vendor quotes against them, and rolled them into one summary with GST. Windows (about ₹54 L) were quoted separately outside the subtotal. Flooring, ceiling and painting, furniture, plumbing fixtures, electrical, automation and UPS were tracked as pending quotes rather than guessed.</p>
+  </div>
+</div></section>
+
+<section id="est-hvac" class="screen proj"><div class="in">
+  <div class="board">
+    <p class="bk">HVAC bid comparison</p>
+    <p class="bbig">−13%</p>
+    <p class="bsub">from Vendor A's first quote to its third ($4K saved, ₹3.1 L)</p>
+<div class="brow"><div class="blab"><b>Vendor A · quote 1, Oct 2024</b></div><div class="btrk"><i style="width:100.0%"></i></div><div class="bval"><b>$27K</b><span>₹23.4 L</span></div></div><div class="brow"><div class="blab"><b>Vendor A · quote 2, Nov 2024</b></div><div class="btrk"><i style="width:95.6%"></i></div><div class="bval"><b>$25K</b><span>₹22.4 L</span></div></div><div class="brow"><div class="blab"><b>Vendor A · quote 3, Dec 2024</b></div><div class="btrk"><i style="width:86.6%;background:#ff6a13"></i></div><div class="bval"><b>$23K</b><span>₹20.3 L</span></div></div><div class="brow"><div class="blab"><b>Vendor B · Dec 2024</b></div><div class="btrk"><i style="width:83.2%"></i></div><div class="bval"><b>$22K</b><span>₹19.5 L</span></div></div><div class="brow"><div class="blab"><b>Vendor C · Dec 2024</b></div><div class="btrk"><i style="width:91.2%"></i></div><div class="bval"><b>$24K</b><span>₹21.3 L</span></div></div><p class="bh">Same scope for every bidder</p><div class="drv"><div><strong>BOD</strong><span>room-by-room tonnage and unit types fixed first</span></div><div><strong>5</strong><span>quotes from 3 vendors, line by line</span></div><div><strong>1</strong><span>work order issued to Vendor A</span></div></div>
+    <p class="bsrc">Converted at about ₹88 per US$.</p>
+  </div>
+  <div>
+    <div class="count mono">Estimating · 6 of 8</div>
+    <h2>HVAC bid comparison</h2>
+    <p class="meta">Nandu Associates · basis of design, BOQ, bid levelling</p>
+    <p class="sub">Rekha Residence, Hyderabad · Oct – Dec 2024</p>
+    <h3>The job</h3>
+    <p class="t">Choosing an HVAC contractor for a VRF system serving every floor of the house.</p>
+    <h3>What I did</h3>
+    <p class="t">I set up the basis of design room by room (area, tonnage, unit type), issued one BOQ to every bidder and levelled five quotes from three vendors line by line, supply and installation separately. Successive rounds brought Vendor A's price down 13% before the work order was issued. Vendor names are withheld.</p>
+  </div>
+</div></section>
+
+<section id="est-sandesh" class="screen proj"><div class="in">
+  <div class="board">
+    <p class="bk">Electrical estimate summary</p>
+    <p class="bbig">$85K</p>
+    <p class="bsub">five packages, excluding GST (₹74.7 L), Sandesh Residence</p>
+<div class="brow"><div class="blab"><b>Internal electrical package</b></div><div class="btrk"><i style="width:100.0%"></i></div><div class="bval"><b>$32K</b><span>₹28.2 L</span></div></div><div class="brow"><div class="blab"><b>External electrical package</b></div><div class="btrk"><i style="width:74.0%"></i></div><div class="bval"><b>$24K</b><span>₹20.9 L</span></div></div><div class="brow"><div class="blab"><b>Solar PV, grid connected</b></div><div class="btrk"><i style="width:42.6%"></i></div><div class="bval"><b>$14K</b><span>₹12.0 L</span></div></div><div class="brow"><div class="blab"><b>DG set</b></div><div class="btrk"><i style="width:31.6%"></i></div><div class="bval"><b>$10K</b><span>₹8.9 L</span></div></div><div class="brow"><div class="blab"><b>Street lighting</b></div><div class="btrk"><i style="width:16.7%"></i></div><div class="bval"><b>$5K</b><span>₹4.7 L</span></div></div><p class="bh">Left out on purpose</p><p style="font-size:13px;color:#4a4a45">Light fixtures, fans, automation, landscape and pool lighting were excluded and kept as separate packages, so the estimate compares cleanly with bids.</p>
+    <p class="bsrc">Converted at about ₹88 per US$.</p>
+  </div>
+  <div>
+    <div class="count mono">Estimating · 7 of 8</div>
+    <h2>Sandesh Residence electrical estimate</h2>
+    <p class="meta">Nandu Associates · consultant estimate review</p>
+    <p class="sub">Aziz Nagar, Hyderabad · Jul 2024 – Apr 2025</p>
+    <h3>The job</h3>
+    <p class="t">Budgeting the full electrical scope for a one-acre villa: internal and external packages, DG set, street lighting and solar PV.</p>
+    <h3>What I did</h3>
+    <p class="t">I coordinated the electrical consultant's load statement, single-line diagram, equipment fit-out drawings and estimate through successive revisions, alongside an unpriced BOQ for tendering.</p>
+  </div>
+</div></section>
+
+<style>
+.gt{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:10px;align-items:center;font-size:13px;padding:3px 0}
+.gtr{position:relative;height:14px;background:#e4dfd3;overflow:hidden}
+.gtr i{position:absolute;top:0;bottom:0}
+.gm .gtr{background:none;height:16px}.gm b{position:absolute;font-size:12px;color:#6b6b65;transform:translateX(-2px)}
+.gleg{font-size:12px;color:#6b6b65;margin:8px 0 0!important}.gleg i{display:inline-block;width:10px;height:10px;margin:0 4px 0 10px;vertical-align:-1px}.gleg i:first-child{margin-left:0}
+@media(max-width:520px){.gt{grid-template-columns:1fr}.gm span{display:none}}
+</style>
+<section id="est-krishna" class="screen proj"><div class="in">
+  <div class="board">
+    <p class="bk">Schedule and quantities</p>
+    <p class="bbig">4 months</p>
+    <p class="bsub">concept to handover, 12 phases, Krishna Residence</p>
+<div class="gt gm"><span></span><div class="gtr"><b style="left:0.0%">M1</b><b style="left:24.6%">M2</b><b style="left:50.0%">M3</b><b style="left:74.6%">M4</b><b style="left:100.0%">End</b></div></div><div class="gt"><span>Concept: mood boards</span><div class="gtr"><i style="left:0.0%;width:7.4%;background:#1f4e8c"></i></div></div><div class="gt"><span>Furniture layout, 2D</span><div class="gtr"><i style="left:21.3%;width:1.6%;background:#1f4e8c"></i></div></div><div class="gt"><span>Ceiling and electrical layouts</span><div class="gtr"><i style="left:57.4%;width:7.4%;background:#ff6a13"></i></div></div><div class="gt"><span>3D renders</span><div class="gtr"><i style="left:61.5%;width:3.3%;background:#ff6a13"></i></div></div><div class="gt"><span>Working drawings</span><div class="gtr"><i style="left:68.9%;width:4.9%;background:#b9b3a6"></i></div></div><div class="gt"><span>Material selection</span><div class="gtr"><i style="left:73.0%;width:1.6%;background:#b9b3a6"></i></div></div><div class="gt"><span>Procurement → execution → close-out</span><div class="gtr"><i style="left:74.6%;width:26.2%;background:#b9b3a6"></i></div></div><p class="gleg"><i style="background:#1f4e8c"></i>Completed <i style="background:#ff6a13"></i>In progress <i style="background:#b9b3a6"></i>Planned</p>
+    <p class="bh">Carpentry BOQ: largest items by area</p>
+<div class="brow"><div class="blab"><b>Wardrobes, 3 bedrooms</b></div><div class="btrk"><i style="width:99.9%"></i></div><div class="bval"><b>19.1 m²</b></div></div><div class="brow"><div class="blab"><b>Bed back panels</b></div><div class="btrk"><i style="width:74.7%"></i></div><div class="bval"><b>14.3 m²</b></div></div><div class="brow"><div class="blab"><b>Kitchen base and wall units</b></div><div class="btrk"><i style="width:51.7%"></i></div><div class="bval"><b>9.9 m²</b></div></div><div class="brow"><div class="blab"><b>Pooja unit and columns</b></div><div class="btrk"><i style="width:14.9%"></i></div><div class="bval"><b>2.9 m²</b></div></div><div class="brow"><div class="blab"><b>Dining table</b></div><div class="btrk"><i style="width:11.8%"></i></div><div class="bval"><b>2.3 m²</b></div></div>
+    <p class="bsrc">From my project timeline sheet and carpentry works BOQ (quantities measured room by room from drawings).</p>
+  </div>
+  <div>
+    <div class="count mono">Estimating · 8 of 8</div>
+    <h2>Krishna Residence schedule and BOQ</h2>
+    <p class="meta">Independent Practice · timeline, quantities, client sign-offs</p>
+    <p class="sub">Hyderabad</p>
+    <h3>The job</h3>
+    <p class="t">Running a full home interior on my own, so the client always knew what was done, what was next and what it would take.</p>
+    <h3>What I did</h3>
+    <p class="t">I kept a phase-by-phase timeline with owners (designer, contractor, client), dates, status and sign-off notes, and measured carpentry quantities room by room for every unit, from shoe racks to wardrobes and the kitchen, as the basis for vendor pricing.</p>
+  </div>
+</div></section>
+
+<section id="architecture" class="band"><div class="in"><h2>Architecture</h2><p>Projects from my Bachelor of Architecture at JNAFAU, national competitions, and my work at Nandu Associates and Finger 6 Architects in India: design, drawings, renders, models and site execution.</p></div></section>
+
+<section id="thesis" class="screen proj"><div class="in">
+  <div class="gal" data-g>
+    <div class="track">
+      <figure data-c="Walkthrough video" style="aspect-ratio:16/9;background:#000"><video controls playsinline preload="none" poster="img/thesis-poster.jpg" style="width:100%;height:100%;object-fit:contain"><source src="thesis-walkthrough.mp4" type="video/mp4"></video></figure>
+      <figure data-c="Aerial view of the craft village" style="aspect-ratio:auto"><img src="img/th-aerial.jpg" alt="Aerial view of the craft village" loading="lazy"></figure>
+      <figure data-c="Renders of the courtyards and lake edge" style="aspect-ratio:auto"><img src="img/th-renders.jpg" alt="Renders of the courtyards and lake edge" loading="lazy"></figure>
+      <figure data-c="Physical model" style="aspect-ratio:auto"><img src="img/th-model.jpg" alt="Physical model" loading="lazy"></figure>
+      <figure data-c="Site analysis and planning" style="aspect-ratio:auto"><img src="img/th-analysis.jpg" alt="Site analysis and planning" loading="lazy"></figure>
+    </div>
+    <div class="gbar"><button type="button" data-p aria-label="Previous image">&larr;</button><output></output><button type="button" data-n aria-label="Next image">&rarr;</button></div>
+  </div>
+  <div>
+    <div class="count mono">Architecture · 1 of 13</div>
+    <h2>Hastha Shilpa Kala Graamam</h2>
+    <p class="meta">B.Arch thesis · cultural centre, handicraft village and tourist hospitality</p>
+    <p class="sub">Incherla, Mulugu, Telangana · AutoCAD, Revit, SketchUp, Lumion, Photoshop</p>
+    <h3>The project</h3>
+    <p class="t">A destination for tourists visiting the Ramappa Temple, a UNESCO World Heritage Site. The village showcases Telangana's heritage, crafts and hospitality and gives visitors a reason to stay longer in the region.</p>
+    <h3>The design</h3>
+    <p class="t">Circulation, landscape and buildings work as one: clustered pavilions sit around water and open courts, built from sustainable, durable materials. I took the project from site analysis through drawings, renders, a physical model and a walkthrough video.</p>
+    <div class="nums"><div><strong>20 acres</strong><span>site, 85,250 sq m</span></div><div><strong>19,486</strong><span>sq m built-up area</span></div><div><strong>10,153</strong><span>sq m ground coverage</span></div></div>
+  </div>
+</div></section>
+
+<section id="mixeduse" class="screen proj"><div class="in">
+  <div class="gal" data-g>
+    <div class="track">
+      <figure data-c="Zoning of the campus" style="aspect-ratio:auto"><img src="img/mx-zones.jpg" alt="Zoning of the campus" loading="lazy"></figure>
+      <figure data-c="Axonometric view" style="aspect-ratio:auto"><img src="img/mx-axo.jpg" alt="Axonometric view" loading="lazy"></figure>
+      <figure data-c="Site and massing" style="aspect-ratio:auto"><img src="img/mx-site.jpg" alt="Site and massing" loading="lazy"></figure>
+      <figure data-c="Sections, elevations and floor plans" style="aspect-ratio:auto"><img src="img/mx-dwg.jpg" alt="Sections, elevations and floor plans" loading="lazy"></figure>
+    </div>
+    <div class="gbar"><button type="button" data-p aria-label="Previous image">&larr;</button><output></output><button type="button" data-n aria-label="Next image">&rarr;</button></div>
+  </div>
+  <div>
+    <div class="count mono">Architecture · 2 of 13</div>
+    <h2>Mixed-use complex, Bangalore</h2>
+    <p class="meta">Nandu Associates · IT tower, luxury hotel, wellness centre and banquet halls</p>
+    <p class="sub">Bangalore, India</p>
+    <h3>The project</h3>
+    <p class="t">A mixed-use campus that brings together an IT tower, a luxury hotel, a wellness centre, amenities, banquet halls and a convention centre for conferences, exhibitions and large events, designed to the relevant codes and standards.</p>
+    <h3>The design</h3>
+    <p class="t">The plan focuses on efficient circulation and smooth links between offices, hotel and event spaces, with flexible office floors and sustainable strategies across the campus.</p>
+  </div>
+</div></section>
+
+<section id="sandesh" class="screen proj"><div class="in">
+  <div class="gal" data-g>
+    <div class="track">
+      <figure data-c="Main house and landscape" style="aspect-ratio:auto"><img src="img/nd-sd-1.jpg" alt="Main house and landscape" loading="lazy"></figure>
+      <figure data-c="Courtyard view" style="aspect-ratio:auto"><img src="img/nd-sd-2.jpg" alt="Courtyard view" loading="lazy"></figure>
+      <figure data-c="Garden and pool side" style="aspect-ratio:auto"><img src="img/nd-sd-3.jpg" alt="Garden and pool side" loading="lazy"></figure>
+      <figure data-c="Coordinated MEP site plan" style="aspect-ratio:auto"><img src="img/nd-sd-mep.jpg" alt="Coordinated MEP site plan" loading="lazy"></figure>
+      <figure data-c="Amenities block: brick marking plan" style="aspect-ratio:auto"><img src="img/nd-sd-brick.jpg" alt="Amenities block: brick marking plan" loading="lazy"></figure>
+      <figure data-c="Courtyard sections" style="aspect-ratio:auto"><img src="img/nd-sd-court.jpg" alt="Courtyard sections" loading="lazy"></figure>
+    </div>
+    <div class="gbar"><button type="button" data-p aria-label="Previous image">&larr;</button><output></output><button type="button" data-n aria-label="Next image">&rarr;</button></div>
+  </div>
+  <div>
+    <div class="count mono">Architecture · 3 of 13</div>
+    <h2>Sandesh Residence</h2>
+    <p class="meta">Nandu Associates · one-acre villa, landscape and site services</p>
+    <p class="sub">Aziz Nagar, Hyderabad · ongoing at handover</p>
+    <h3>The project</h3>
+    <p class="t">A one-acre farmhouse villa with a main house, parking and amenities blocks, a security cabin, courtyards, water bodies and landscaped grounds.</p>
+    <h3>What I did</h3>
+    <p class="t">I oversaw landscape design with the landscape consultant and coordinated site MEP and lighting. I produced construction drawings (setting-out and brick-marking plans for the amenities block, parking block and security cabin), coordinated structural drawings for the overhead tank and retaining wall, prepared MEP-integrated site plans, and detailed gates, rain chains and the backyard roof extension.</p>
+  </div>
+</div></section>
+
+<section id="honeycomb" class="screen proj"><div class="in">
+  <div class="gal" data-g>
+    <div class="track">
+      <figure data-c="Front view" style="aspect-ratio:auto"><img src="img/nd-hc-1.jpg" alt="Front view" loading="lazy"></figure>
+      <figure data-c="Aerial view" style="aspect-ratio:auto"><img src="img/nd-hc-2.jpg" alt="Aerial view" loading="lazy"></figure>
+      <figure data-c="Entrance side" style="aspect-ratio:auto"><img src="img/nd-hc-3.jpg" alt="Entrance side" loading="lazy"></figure>
+      <figure data-c="Terrace and garden" style="aspect-ratio:auto"><img src="img/nd-hc-4.jpg" alt="Terrace and garden" loading="lazy"></figure>
+      <figure data-c="Elevation study" style="aspect-ratio:auto"><img src="img/nd-hc-elev.jpg" alt="Elevation study" loading="lazy"></figure>
+      <figure data-c="Section" style="aspect-ratio:auto"><img src="img/nd-hc-sec.jpg" alt="Section" loading="lazy"></figure>
+    </div>
+    <div class="gbar"><button type="button" data-p aria-label="Previous image">&larr;</button><output></output><button type="button" data-n aria-label="Next image">&rarr;</button></div>
+  </div>
+  <div>
+    <div class="count mono">Architecture · 4 of 13</div>
+    <h2>Honeycomb Villa</h2>
+    <p class="meta">Nandu Associates · 3D modelling and visualization</p>
+    <p class="sub">Hyderabad</p>
+    <h3>The project</h3>
+    <p class="t">A two-story residential villa with deep overhangs, terraces and landscaped grounds.</p>
+    <h3>What I did</h3>
+    <p class="t">I built the 3D model in SketchUp from the floor plans, worked through nine rounds of elevation and section studies, and produced the final renders in Lumion.</p>
+  </div>
+</div></section>
+
+<section id="villagreens" class="screen proj"><div class="in">
+  <div class="gal" data-g>
+    <div class="track">
+      <figure data-c="Massing study" style="aspect-ratio:auto"><img src="img/nd-vg-1.jpg" alt="Massing study" loading="lazy"></figure>
+      <figure data-c="Massing study, street side" style="aspect-ratio:auto"><img src="img/nd-vg-2.jpg" alt="Massing study, street side" loading="lazy"></figure>
+      <figure data-c="Massing study, rear" style="aspect-ratio:auto"><img src="img/nd-vg-3.jpg" alt="Massing study, rear" loading="lazy"></figure>
+      <figure data-c="Floor plan, revision 15" style="aspect-ratio:auto"><img src="img/nd-vg-plan.jpg" alt="Floor plan, revision 15" loading="lazy"></figure>
+      <figure data-c="Roof plan" style="aspect-ratio:auto"><img src="img/nd-vg-sec.jpg" alt="Roof plan" loading="lazy"></figure>
+    </div>
+    <div class="gbar"><button type="button" data-p aria-label="Previous image">&larr;</button><output></output><button type="button" data-n aria-label="Next image">&rarr;</button></div>
+  </div>
+  <div>
+    <div class="count mono">Architecture · 5 of 13</div>
+    <h2>Villa Greens</h2>
+    <p class="meta">Nandu Associates · residential villa design</p>
+    <p class="sub">Hyderabad · ongoing at handover</p>
+    <h3>The project</h3>
+    <p class="t">A private villa inspired by Hotel Siam in Singapore, translating the client's favorite design language into a personal home.</p>
+    <h3>What I did</h3>
+    <p class="t">I developed the floor plans through 15 revisions with the client, from site study and bye-law checks to 3D massing studies. At handover, plans were final and I was working on sections and municipal drawings.</p>
+  </div>
+</div></section>
+
+<section id="sanjana" class="screen proj"><div class="in">
+  <div class="gal" data-g>
+    <div class="track">
+      <figure data-c="Site contours" style="aspect-ratio:auto"><img src="img/nd-sj-site.jpg" alt="Site contours" loading="lazy"></figure>
+      <figure data-c="Structural 3D model" style="aspect-ratio:auto"><img src="img/nd-sj-str1.jpg" alt="Structural 3D model" loading="lazy"></figure>
+      <figure data-c="Structural 3D model, stair core" style="aspect-ratio:auto"><img src="img/nd-sj-str2.jpg" alt="Structural 3D model, stair core" loading="lazy"></figure>
+      <figure data-c="Floor plans with column layout" style="aspect-ratio:auto"><img src="img/nd-sj-plan.jpg" alt="Floor plans with column layout" loading="lazy"></figure>
+      <figure data-c="Column and beam layout" style="aspect-ratio:auto"><img src="img/nd-sj-col.jpg" alt="Column and beam layout" loading="lazy"></figure>
+    </div>
+    <div class="gbar"><button type="button" data-p aria-label="Previous image">&larr;</button><output></output><button type="button" data-n aria-label="Next image">&rarr;</button></div>
+  </div>
+  <div>
+    <div class="count mono">Architecture · 6 of 13</div>
+    <h2>Sanjana Residence</h2>
+    <p class="meta">Nandu Associates · structural and working drawings</p>
+    <p class="sub">Hyderabad · ongoing at handover</p>
+    <h3>The project</h3>
+    <p class="t">A new independent house taken from design through municipal approval and into construction drawings.</p>
+    <h3>What I did</h3>
+    <p class="t">I prepared the municipal submission and, after the building permit, the working and structural drawings: setting-out plan, centerline plan, column and beam framing layouts and sections. I built a structural 3D model to coordinate column layouts with the structural consultant, who returned footing details. The staircase and facade were in design at handover.</p>
+  </div>
+</div></section>
+
+<section id="ssk" class="screen proj"><div class="in">
+  <div class="gal" data-g>
+    <div class="track">
+      <figure data-c="Concept render" style="aspect-ratio:auto"><img src="img/fl-ssk-render.jpg" alt="Concept render" loading="lazy"></figure>
+      <figure data-c="Conceptual massing model" style="aspect-ratio:auto"><img src="img/fl-ssk-model.jpg" alt="Conceptual massing model" loading="lazy"></figure>
+      <figure data-c="Site plan" style="aspect-ratio:auto"><img src="img/fl-ssk-site.jpg" alt="Site plan" loading="lazy"></figure>
+    </div>
+    <div class="gbar"><button type="button" data-p aria-label="Previous image">&larr;</button><output></output><button type="button" data-n aria-label="Next image">&rarr;</button></div>
+  </div>
+  <div>
+    <div class="count mono">Architecture · 7 of 13</div>
+    <h2>SSK Printers facility</h2>
+    <p class="meta">Independent Practice · printing press, concept design</p>
+    <p class="sub">Industrial facility</p>
+    <h3>The project</h3>
+    <p class="t">A new facility for a printing press client, planned around how paper actually moves through the shop.</p>
+    <h3>What I did</h3>
+    <p class="t">I surveyed and photographed the existing works, mapped every production activity (cutting, printing, texture and lamination, automatic and manual punching) and the designer, accounts and MD cabins, then turned that flow into a site plan and conceptual massing model with sustainability strategies. I also prepared the fee proposal.</p>
+  </div>
+</div></section>
+
+<section id="wraparound" class="screen proj"><div class="in">
+  <div class="gal" data-g>
+    <div class="track">
+      <figure data-c="Massing, street view" style="aspect-ratio:auto"><img src="img/fl-wa-elev1.jpg" alt="Massing, street view" loading="lazy"></figure>
+      <figure data-c="Massing, corner view" style="aspect-ratio:auto"><img src="img/fl-wa-elev2.jpg" alt="Massing, corner view" loading="lazy"></figure>
+      <figure data-c="Floor plan option 1" style="aspect-ratio:auto"><img src="img/fl-wa-plan1.jpg" alt="Floor plan option 1" loading="lazy"></figure>
+      <figure data-c="Floor plan option 2" style="aspect-ratio:auto"><img src="img/fl-wa-plan2.jpg" alt="Floor plan option 2" loading="lazy"></figure>
+      <figure data-c="Floor plan option 3" style="aspect-ratio:auto"><img src="img/fl-wa-plan3.jpg" alt="Floor plan option 3" loading="lazy"></figure>
+      <figure data-c="Logo for Vrishni Infratech" style="aspect-ratio:auto"><img src="img/fl-vr-logo.jpg" alt="Logo for Vrishni Infratech" loading="lazy"></figure>
+    </div>
+    <div class="gbar"><button type="button" data-p aria-label="Previous image">&larr;</button><output></output><button type="button" data-n aria-label="Next image">&rarr;</button></div>
+  </div>
+  <div>
+    <div class="count mono">Architecture · 8 of 13</div>
+    <h2>Wrap-around apartments, Rajendra Nagar</h2>
+    <p class="meta">Independent Practice · residential block for Vrishni Infratech</p>
+    <p class="sub">Rajendra Nagar, Hyderabad</p>
+    <h3>The project</h3>
+    <p class="t">An apartment block for a developer client, with homes wrapped around a central core on a tight urban plot.</p>
+    <h3>What I did</h3>
+    <p class="t">I checked setbacks (3 m front, 2.5 m rear) and site data, developed three floor-plan options and a 3D massing model, and sent the scheme to the client. For the same client I designed the Vrishni Infratech logo and its signage boards.</p>
+  </div>
+</div></section>
+
+<section id="unitymall" class="screen proj"><div class="in">
+  <div class="gal" data-g>
+    <div class="track">
+      <figure data-c="Unity Mall on its hillside site" style="aspect-ratio:auto"><img src="img/um-render.jpg" alt="Unity Mall on its hillside site" loading="lazy"></figure>
+      <figure data-c="Site plan, elevations and sections" style="aspect-ratio:auto"><img src="img/um-site.jpg" alt="Site plan, elevations and sections" loading="lazy"></figure>
+      <figure data-c="Circular floor plans" style="aspect-ratio:auto"><img src="img/um-plans.jpg" alt="Circular floor plans" loading="lazy"></figure>
+    </div>
+    <div class="gbar"><button type="button" data-p aria-label="Previous image">&larr;</button><output></output><button type="button" data-n aria-label="Next image">&rarr;</button></div>
+  </div>
+  <div>
+    <div class="count mono">Architecture · 9 of 13</div>
+    <h2>Unity Mall, Visakhapatnam</h2>
+    <p class="meta">Finger 6 Architects · public mall for GI-tagged goods</p>
+    <p class="sub">Visakhapatnam, Andhra Pradesh</p>
+    <h3>The project</h3>
+    <p class="t">Unity Mall is a Central Government initiative planned in every Indian state, giving each state one place to showcase and sell its GI-tagged products.</p>
+    <h3>My part</h3>
+    <p class="t">During my internship at Finger 6 Architects I prepared the project's four-division cost estimate: site clearance, civil, MEP and site development.</p>
+    <div class="nums"><div><strong>~170,000</strong><span>SF building</span></div><div><strong>~$19.6M</strong><span>estimated cost</span></div><div><strong>4</strong><span>estimate divisions</span></div></div>
+  </div>
+</div></section>
+
+<section id="apcob" class="screen proj"><div class="in">
+  <div class="gal" data-g>
+    <div class="track">
+      <figure data-c="Academic block" style="aspect-ratio:auto"><img src="img/ap-render.jpg" alt="Academic block" loading="lazy"></figure>
+      <figure data-c="Hostel block and campus views" style="aspect-ratio:auto"><img src="img/ap-renders.jpg" alt="Hostel block and campus views" loading="lazy"></figure>
+      <figure data-c="Elevations and site plan" style="aspect-ratio:auto"><img src="img/ap-dwg.jpg" alt="Elevations and site plan" loading="lazy"></figure>
+      <figure data-c="Working drawing: academic block elevations" style="aspect-ratio:auto"><img src="img/ap-wd-elev.jpg" alt="Academic block elevations working drawing" loading="lazy"></figure>
+      <figure data-c="Working drawing: staircase plans and section" style="aspect-ratio:auto"><img src="img/ap-wd-stair.jpg" alt="Staircase working drawing" loading="lazy"></figure>
+    </div>
+    <div class="gbar"><button type="button" data-p aria-label="Previous image">&larr;</button><output></output><button type="button" data-n aria-label="Next image">&rarr;</button></div>
+  </div>
+  <div>
+    <div class="count mono">Architecture · 10 of 13</div>
+    <h2>APCOB Training Centre, Kadapa</h2>
+    <p class="meta">Finger 6 Architects · co-operative training institute, academic block and hostel</p>
+    <p class="sub">Kadapa, Andhra Pradesh · AutoCAD, SketchUp, Lumion</p>
+    <h3>The project</h3>
+    <p class="t">A campus for the Andhra Pradesh State Co-operative Bank: a dedicated training institute with an academic block and hostel on a 2.18-acre site.</p>
+    <h3>The design</h3>
+    <p class="t">A neo-classical language of balanced proportions, formal symmetry and classic detailing gives the institute a clear identity and sense of permanence. I worked on the working drawing set: floor plans, elevations, door and window details and staircase sections.</p>
+  </div>
+</div></section>
+
+<section id="eco" class="screen proj"><div class="in">
+  <div class="gal" data-g>
+    <div class="track">
+      <figure data-c="The three pods" style="aspect-ratio:auto"><img src="img/eco-section.jpg" alt="Render of the three Eco 2.0 domes" loading="lazy"></figure>
+      <figure data-c="Master key plan and growth over time" style="aspect-ratio:auto"><img src="img/eco-pods.jpg" alt="Board showing the pods, master key plan and growth stages" loading="lazy"></figure>
+    </div>
+    <div class="gbar"><button type="button" data-p aria-label="Previous image">&larr;</button><output></output><button type="button" data-n aria-label="Next image">&rarr;</button></div>
+  </div>
+  <div>
+    <div class="count mono">Architecture · 11 of 13</div>
+    <h2>Eco 2.0</h2>
+    <p class="meta">Winner, G-Sen Trophy · 65th NASA Convention</p>
+    <p class="sub">National architecture student competition · out of 100 teams · 2022 – 2023 · Lakhpat, Gujarat</p>
+    <h3>The project</h3>
+    <p class="t">A self-sustaining settlement for 180 families on a drought-hit 20-acre site, built as three connected domed pods.</p>
+    <h3>The idea</h3>
+    <p class="t">Fog catchers and rainwater capture supply water, photovoltaic glass makes power, and hydroponics and biogas close the food and waste loop, so the settlement helps the land recover over time.</p>
+  </div>
+</div></section>
+
+<section id="oasis" class="screen proj"><div class="in">
+  <div class="gal" data-g>
+    <div class="track">
+      <figure data-c="Competition board: why lakes are dying" style="aspect-ratio:auto"><img src="img/msl-board.jpg" alt="Board on lake pollution and the Ameenpur Lake site" loading="lazy"></figure>
+    </div>
+    <div class="gbar"><button type="button" data-p aria-label="Previous image">&larr;</button><output></output><button type="button" data-n aria-label="Next image">&rarr;</button></div>
+  </div>
+  <div>
+    <div class="count mono">Architecture · 12 of 13</div>
+    <h2>Bio-Integrated Oasis</h2>
+    <p class="meta">Finalist, Mohammed Shaheer Landscape Trophy · 66th NASA Convention</p>
+    <p class="sub">National architecture student competition · out of 100 teams · Hyderabad, India</p>
+    <h3>The project</h3>
+    <p class="t">A landscape plan to restore the 320-acre Ameenpur Lake in Hyderabad.</p>
+    <h3>The idea</h3>
+    <p class="t">A 65 m buffer ring of 11 gardens protects the shoreline, and a 3-acre sewage treatment plant cleans the water before it reaches the lake.</p>
+  </div>
+</div></section>
+
+<section id="otherwork" class="screen proj"><div class="in">
+  <div class="gal" data-g>
+    <div class="track">
+      <figure data-c="GHR Memorial: final placard" style="aspect-ratio:auto;max-height:80vh;overflow-y:auto;display:block"><img src="img/nd-cm-final.jpg" alt="Final memorial placard with spiral plan and milestones" loading="lazy" style="height:auto;max-height:none;object-fit:initial;width:100%"></figure>
+      <figure data-c="High-rise apartments and Honeycomb Villa" style="aspect-ratio:auto"><img src="img/ms-highrise.jpg" alt="High-rise apartments and Honeycomb Villa" loading="lazy"></figure>
+      <figure data-c="Competition sheet: Koothandavar, The Silent Chronicle" style="aspect-ratio:auto"><img src="img/comp-koothandavar.jpg" alt="Koothandavar competition sheet" loading="lazy"></figure>
+      <figure data-c="Competition sheet: The Tree Torus" style="aspect-ratio:auto"><img src="img/comp-treetorus.jpg" alt="The Tree Torus competition sheet" loading="lazy"></figure>
+    </div>
+    <div class="gbar"><button type="button" data-p aria-label="Previous image">&larr;</button><output></output><button type="button" data-n aria-label="Next image">&rarr;</button></div>
+  </div>
+  <div>
+    <div class="count mono">Architecture · 13 of 13</div>
+    <h2>Miscellaneous</h2>
+    <p class="meta">Memorial design · Revit and Lumion models · competition entries</p>
+    <p class="sub">Hyderabad</p>
+    <h3>GHR's Memorial · Nandu Associates</h3>
+    <p class="t">A garden memorial for a hotelier, laid out on a golden-ratio spiral: a walkway and key nodes trace his career, monolithic "musical stones" mark the hotels he built, and a circle of rocks recalls the morning walks with friends. I developed the concept and spiral layout, with a floor inlay strip and an LED strip on the roof tracing the two spirals, and designed the final memorial placard mapping his personal and professional milestones.</p>
+    <h3>Models</h3>
+    <p class="t">Detailed Revit models and Lumion renders for high-rise apartment towers.</p>
+    <h3>Competitions</h3>
+    <p class="t">"The Silent Chronicle", an entry for the Koothandavar temple festival site at Koovagam, with plans, sections and a concept story told in illustrated panels. "The Tree Torus", a sculptural ring structure developed stage by stage, with models and site views.</p>
+  </div>
+</div></section>
+
+<section id="interiors" class="band"><div class="in"><h2>Interiors</h2><p>Hospitality and residential interiors from Nandu Associates and Finger 6 Architects: mood boards, layouts, ceilings and elevations, services coordination, renders, BOQs and site execution.</p></div></section>
+
+<section id="saffron" class="screen proj"><div class="in">
+  <div class="gal" data-g>
+    <div class="track">
+      <figure data-c="Live kitchen and buffet" style="aspect-ratio:auto"><img src="img/nd-ss-1.jpg" alt="Live kitchen and buffet" loading="lazy"></figure>
+      <figure data-c="Coffee counter and bar display" style="aspect-ratio:auto"><img src="img/nd-ss-2.jpg" alt="Coffee counter and bar display" loading="lazy"></figure>
+      <figure data-c="Café seating" style="aspect-ratio:auto"><img src="img/nd-ss-3.jpg" alt="Café seating" loading="lazy"></figure>
+      <figure data-c="Buffet counters" style="aspect-ratio:auto"><img src="img/nd-ss-4.jpg" alt="Buffet counters" loading="lazy"></figure>
+      <figure data-c="Layout plan" style="aspect-ratio:auto"><img src="img/nd-ss-plan.jpg" alt="Layout plan" loading="lazy"></figure>
+      <figure data-c="Ceiling and elevation drawing" style="aspect-ratio:auto"><img src="img/nd-ss-rcp.jpg" alt="Ceiling and elevation drawing" loading="lazy"></figure>
+    </div>
+    <div class="gbar"><button type="button" data-p aria-label="Previous image">&larr;</button><output></output><button type="button" data-n aria-label="Next image">&rarr;</button></div>
+  </div>
+  <div>
+    <div class="count mono">Interiors · 1 of 8</div>
+    <h2>Saffron Soul café, Marigold Hotel</h2>
+    <p class="meta">Nandu Associates · hospitality interiors, completed</p>
+    <p class="sub">Marigold Hotel, Hyderabad · occupied 5-star hotel</p>
+    <h3>The project</h3>
+    <p class="t">A redesign of the hotel's all-day café: seating, bar display, coffee counter, live kitchen and buffet counters, done as a phased renovation while the hotel stayed open.</p>
+    <h3>What I did</h3>
+    <p class="t">I built the mood board and design, produced the GFC and working drawings, coordinated the kitchen consultant's equipment schedule and vendor shop drawings for the buffet counters and bar, finalized countertop finishes, and oversaw execution on site with the work zone isolated so hotel operations continued.</p>
+  </div>
+</div></section>
+
+<section id="rekha" class="screen proj"><div class="in">
+  <div class="gal" data-g>
+    <div class="track">
+      <figure data-c="Second floor: hall and study" style="aspect-ratio:auto"><img src="img/nd-rk-1.jpg" alt="Second floor: hall and study" loading="lazy"></figure>
+      <figure data-c="Bedroom" style="aspect-ratio:auto"><img src="img/nd-rk-2.jpg" alt="Bedroom" loading="lazy"></figure>
+      <figure data-c="Master bedroom" style="aspect-ratio:auto"><img src="img/nd-rk-3.jpg" alt="Master bedroom" loading="lazy"></figure>
+      <figure data-c="Double-height hall" style="aspect-ratio:auto"><img src="img/nd-rk-4.jpg" alt="Double-height hall" loading="lazy"></figure>
+      <figure data-c="Master toilet" style="aspect-ratio:auto"><img src="img/nd-rk-t1.jpg" alt="Master toilet" loading="lazy"></figure>
+      <figure data-c="Staircase" style="aspect-ratio:auto"><img src="img/nd-rk-stair.jpg" alt="Staircase" loading="lazy"></figure>
+      <figure data-c="Reflected ceiling plan with services" style="aspect-ratio:auto"><img src="img/nd-rk-rcp.jpg" alt="Reflected ceiling plan with services" loading="lazy"></figure>
+    </div>
+    <div class="gbar"><button type="button" data-p aria-label="Previous image">&larr;</button><output></output><button type="button" data-n aria-label="Next image">&rarr;</button></div>
+  </div>
+  <div>
+    <div class="count mono">Interiors · 2 of 8</div>
+    <h2>Rekha Residence</h2>
+    <p class="meta">Nandu Associates · full interior redesign, Japandi style</p>
+    <p class="sub">Hyderabad · on site at handover</p>
+    <h3>The project</h3>
+    <p class="t">A complete interior redesign of a multi-floor independent house in a Japandi style.</p>
+    <h3>What I did</h3>
+    <p class="t">I developed interior layouts coordinated with HVAC, electrical, plumbing and automation; drew reflected ceiling plans, lighting layouts, toilet and staircase details and carpentry drawings; selected fixtures and furniture; and prepared the BOQs and vendor comparisons used to award each package (see Estimating). I visited site regularly with the project management team during civil, electrical and plumbing works.</p>
+  </div>
+</div></section>
+
+<section id="krishna" class="screen proj"><div class="in">
+  <div class="gal" data-g>
+    <div class="track">
+      <figure data-c="Entrance foyer" style="aspect-ratio:auto"><img src="img/nd-kr-1.jpg" alt="Entrance foyer" loading="lazy"></figure>
+      <figure data-c="Lobby" style="aspect-ratio:auto"><img src="img/nd-kr-2.jpg" alt="Lobby" loading="lazy"></figure>
+      <figure data-c="Living room" style="aspect-ratio:auto"><img src="img/nd-kr-3.jpg" alt="Living room" loading="lazy"></figure>
+      <figure data-c="Corridor and pooja niche" style="aspect-ratio:auto"><img src="img/nd-kr-4.jpg" alt="Corridor and pooja niche" loading="lazy"></figure>
+      <figure data-c="Ceiling layout and renders" style="aspect-ratio:auto"><img src="img/fl-kr-plan.jpg" alt="Ceiling layout" loading="lazy"></figure>
+      <figure data-c="Lobby ceiling and elevation detail" style="aspect-ratio:auto"><img src="img/fl-kr-rcp2.jpg" alt="Lobby detail" loading="lazy"></figure>
+      <figure data-c="Mood board: lobby" style="aspect-ratio:auto"><img src="img/nd-kr-mood.jpg" alt="Mood board: lobby" loading="lazy"></figure>
+      <figure data-c="Reflected ceiling plan" style="aspect-ratio:auto"><img src="img/nd-kr-rcp.jpg" alt="Reflected ceiling plan" loading="lazy"></figure>
+    </div>
+    <div class="gbar"><button type="button" data-p aria-label="Previous image">&larr;</button><output></output><button type="button" data-n aria-label="Next image">&rarr;</button></div>
+  </div>
+  <div>
+    <div class="count mono">Interiors · 3 of 8</div>
+    <h2>Krishna Residence</h2>
+    <p class="meta">Independent Practice · residential interiors, mood boards, ceilings, renders</p>
+    <p class="sub">Hyderabad</p>
+    <h3>The project</h3>
+    <p class="t">Interiors for a family home: foyer, lobby, living, dining, pooja, bedrooms and balconies.</p>
+    <h3>What I did</h3>
+    <p class="t">I ran the project end to end: concept mood boards approved by the client, furniture layout, reflected ceiling and electrical layouts, SketchUp model and renders, a carpentry BOQ and a phase-by-phase timeline from concept to handover (see Estimating).</p>
+  </div>
+</div></section>
+
+<section id="peeka" class="screen proj"><div class="in">
+  <div class="gal" data-g>
+    <div class="track">
+      <figure data-c="Design sheet: renders and layout" style="aspect-ratio:auto"><img src="img/fl-pk-sheet.jpg" alt="Design sheet: renders and layout" loading="lazy"></figure>
+      <figure data-c="Ceiling and wall sections" style="aspect-ratio:auto"><img src="img/fl-pk-section.jpg" alt="Ceiling and wall sections" loading="lazy"></figure>
+    </div>
+    <div class="gbar"><button type="button" data-p aria-label="Previous image">&larr;</button><output></output><button type="button" data-n aria-label="Next image">&rarr;</button></div>
+  </div>
+  <div>
+    <div class="count mono">Interiors · 4 of 8</div>
+    <h2>Peeka boutique</h2>
+    <p class="meta">Independent Practice · retail interior</p>
+    <p class="sub">Hyderabad</p>
+    <h3>The project</h3>
+    <p class="t">A fashion boutique: display walls, mannequin stools, a seating corner and a dressing room under a stretch ceiling.</p>
+    <h3>What I did</h3>
+    <p class="t">I designed the layout, ceiling and sections, and ran a selections tracker with vendors for automation, CCTV and smart lock, lighting, AC, aluminium and glass doors, paint, carpet and carpentry.</p>
+  </div>
+</div></section>
+
+<section id="hospitality" class="screen proj"><div class="in">
+  <div class="gal" data-g>
+    <div class="track">
+      <figure data-c="Avasa: bar display concept" style="aspect-ratio:auto"><img src="img/nd-av-bar.jpg" alt="Avasa: bar display concept" loading="lazy"></figure>
+      <figure data-c="Avasa: coffee counter drawings" style="aspect-ratio:auto"><img src="img/nd-av-coffee.jpg" alt="Avasa: coffee counter drawings" loading="lazy"></figure>
+      <figure data-c="Marigold Hotel: spa layout" style="aspect-ratio:auto"><img src="img/nd-spa.jpg" alt="Marigold Hotel: spa layout" loading="lazy"></figure>
+      <figure data-c="The Leela: basement wellness centre" style="aspect-ratio:auto"><img src="img/nd-leela.jpg" alt="The Leela: basement wellness centre" loading="lazy"></figure>
+      <figure data-c="GPH: restaurant layout" style="aspect-ratio:auto"><img src="img/nd-gph.jpg" alt="GPH: restaurant layout" loading="lazy"></figure>
+    </div>
+    <div class="gbar"><button type="button" data-p aria-label="Previous image">&larr;</button><output></output><button type="button" data-n aria-label="Next image">&rarr;</button></div>
+  </div>
+  <div>
+    <div class="count mono">Interiors · 5 of 8</div>
+    <h2>Hospitality design work</h2>
+    <p class="meta">Nandu Associates · bars, counters, spa and wellness layouts</p>
+    <p class="sub">Hyderabad</p>
+    <h3>The projects</h3>
+    <p class="t">Shorter hospitality packages for hotel clients: Avasa's bar display and coffee counter, a spa for Marigold Hotel, a basement wellness centre for The Leela, and new layouts for GPH.</p>
+    <h3>What I did</h3>
+    <p class="t">I drew the bar and coffee counter designs for Avasa's CEO approval, laid out the spa and wellness treatment rooms, and worked on GPH layouts before handing them over.</p>
+  </div>
+</div></section>
+
+<section id="int-kurnool" class="screen proj"><div class="in">
+  <div class="gal" data-g>
+    <div class="track">
+      <figure data-c="Proposed auditorium" style="aspect-ratio:auto"><img src="img/int-kurnool.jpg" alt="Proposed auditorium" loading="lazy"></figure>
+      <figure data-c="Auditorium layout" style="aspect-ratio:auto"><img src="img/int-kurnool-plan.jpg" alt="Auditorium layout" loading="lazy"></figure>
+      <figure data-c="Site visit: existing auditorium" style="aspect-ratio:auto"><img src="img/int-kurnool-site.jpg" alt="Site visit: existing auditorium" loading="lazy"></figure>
+    </div>
+    <div class="gbar"><button type="button" data-p aria-label="Previous image">&larr;</button><output></output><button type="button" data-n aria-label="Next image">&rarr;</button></div>
+  </div>
+  <div>
+    <div class="count mono">Interiors · 6 of 8</div>
+    <h2>Kurnool Collectorate auditorium</h2>
+    <p class="meta">Finger 6 Architects · site measurements, existing drawings, redesign</p>
+    <p class="sub">Kurnool, Andhra Pradesh</p>
+    <h3>The job</h3>
+    <p class="t">Redesigning the Collectorate's auditorium, building elevation and main entrance.</p>
+    <h3>What I did</h3>
+    <p class="t">I visited the site to measure the existing building, drafted the existing plan, and worked on the auditorium redesign: seating layout, stage and finishes.</p>
+  </div>
+</div></section>
+
+<section id="int-surya" class="screen proj"><div class="in">
+  <div class="gal" data-g>
+    <div class="track">
+      <figure data-c="Kitchen render" style="aspect-ratio:auto"><img src="img/int-surya.jpg" alt="Kitchen render" loading="lazy"></figure>
+      <figure data-c="Floor plan with fixtures" style="aspect-ratio:auto"><img src="img/int-surya-dwg.jpg" alt="Floor plan with fixtures" loading="lazy"></figure>
+    </div>
+    <div class="gbar"><button type="button" data-p aria-label="Previous image">&larr;</button><output></output><button type="button" data-n aria-label="Next image">&rarr;</button></div>
+  </div>
+  <div>
+    <div class="count mono">Interiors · 7 of 8</div>
+    <h2>Surya Hospital residence</h2>
+    <p class="meta">Finger 6 Architects · 2D ceilings, internal wall elevations</p>
+    <p class="sub">Chirala, Andhra Pradesh</p>
+    <h3>The job</h3>
+    <p class="t">Interiors for a residential floor: living, bedrooms, kitchen, toilets and dressing areas.</p>
+    <h3>What I did</h3>
+    <p class="t">I prepared the 2D ceiling plans and internal wall elevations used to build the interiors.</p>
+  </div>
+</div></section>
+
+<section id="int-govardhan" class="screen proj"><div class="in">
+  <div class="gal" data-g>
+    <div class="track">
+      <figure data-c="Design options" style="aspect-ratio:auto"><img src="img/int-gov-1.jpg" alt="Design options" loading="lazy"></figure>
+      <figure data-c="Final: drawing, dining and bedrooms" style="aspect-ratio:auto"><img src="img/int-gov-2.jpg" alt="Final: drawing, dining and bedrooms" loading="lazy"></figure>
+      <figure data-c="Final: living, kitchen and master bedroom" style="aspect-ratio:auto"><img src="img/int-gov-3.jpg" alt="Final: living, kitchen and master bedroom" loading="lazy"></figure>
+    </div>
+    <div class="gbar"><button type="button" data-p aria-label="Previous image">&larr;</button><output></output><button type="button" data-n aria-label="Next image">&rarr;</button></div>
+  </div>
+  <div>
+    <div class="count mono">Interiors · 8 of 8</div>
+    <h2>Govardhan Residence</h2>
+    <p class="meta">Finger 6 Architects · interior and false-ceiling renders</p>
+    <p class="sub">Residential interiors</p>
+    <h3>The job</h3>
+    <p class="t">Interiors for a family home: drawing room, dining, living, kitchen and bedrooms.</p>
+    <h3>What I did</h3>
+    <p class="t">I produced interior and false-ceiling renders, first as options for the client and then as the final approved design.</p>
+  </div>
+</div></section>
+
+<style>
+.about{border-top:5px solid var(--line);flex-direction:column;align-items:stretch}
+.about .in{max-width:1240px;margin:0 auto;width:100%}
+.about h2{font-size:clamp(32px,5vw,52px);margin-bottom:20px}
+.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,4vw,56px);align-items:end}
+.ab .lede{color:#dcdcd8;font-size:18px;margin:0 0 18px;max-width:30em}
+.replay{background:none;border:2px solid var(--ink);color:var(--ink);font:700 15px Manrope,sans-serif;min-height:44px;padding:0 16px;cursor:pointer}
+.replay:hover{background:var(--ink);color:var(--bg)}
+.site{position:relative;padding-top:90px}
+.crane{position:absolute;top:0;left:calc(50% - 190px);width:260px;height:auto;stroke:var(--ink);fill:none;stroke-width:2}
+.tower{display:flex;flex-direction:column-reverse;align-items:center;gap:6px;border-bottom:5px solid var(--line);padding-bottom:6px}
+.blk{width:var(--w);position:relative;color:#111;padding:14px;display:grid;grid-template-columns:minmax(0,1fr);box-shadow:inset 0 -5px 0 rgba(0,0,0,.25)}
+.blk .bx{background:rgba(255,255,255,.9);padding:10px 14px;display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);gap:2px 14px;border-left:5px solid var(--tag)}
+.blk .stg{position:absolute;top:-11px;left:14px;background:var(--tag);color:#fff;font:700 12px/1 Manrope,sans-serif;padding:5px 8px}
+.blk .y{font:500 13px/1.4 "JetBrains Mono",monospace;padding-top:3px}
+.blk b{display:block;font-size:16px;line-height:1.25}
+.blk p{margin:3px 0 0;font-size:14px;line-height:1.45}
+.blk .gave{margin-top:6px;font-size:13px;font-weight:700;color:#7a3a10}
+.sk-found{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2716%27%20height%3D%2716%27%3E%3Crect%20width%3D%2716%27%20height%3D%2716%27%20fill%3D%27%23b9b4aa%27/%3E%3Cpath%20d%3D%27M0%2016L16%200%27%20stroke%3D%27%238e897f%27%20stroke-width%3D%271.2%27/%3E%3Ccircle%20cx%3D%274%27%20cy%3D%275%27%20r%3D%27.8%27%20fill%3D%27%237d786f%27/%3E%3Ccircle%20cx%3D%2711%27%20cy%3D%2712%27%20r%3D%27.7%27%20fill%3D%27%237d786f%27/%3E%3C/svg%3E");--tag:#6d6a63;min-height:120px;border-top:8px solid #8e897f}
+.sk-frame{background:linear-gradient(90deg,#8f8b83 0 18px,transparent 18px calc(50% - 9px),#8f8b83 calc(50% - 9px) calc(50% + 9px),transparent calc(50% + 9px) calc(100% - 18px),#8f8b83 calc(100% - 18px)),#dcd8cf;border-top:12px solid #7f7b73;--tag:#5e5a52}
+.sk-brick{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2748%27%20height%3D%2724%27%3E%3Crect%20width%3D%2748%27%20height%3D%2724%27%20fill%3D%27%23e6dac8%27/%3E%3Crect%20x%3D%271%27%20y%3D%271%27%20width%3D%2746%27%20height%3D%2710%27%20fill%3D%27%23b4532f%27/%3E%3Crect%20x%3D%27-23%27%20y%3D%2713%27%20width%3D%2746%27%20height%3D%2710%27%20fill%3D%27%23a84a29%27/%3E%3Crect%20x%3D%2725%27%20y%3D%2713%27%20width%3D%2746%27%20height%3D%2710%27%20fill%3D%27%23a84a29%27/%3E%3C/svg%3E");--tag:#a84a29}
+.sk-glass{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2764%27%20height%3D%2760%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23a9d2ee%27/%3E%3Cstop%20offset%3D%27.5%27%20stop-color%3D%27%23e6f4fc%27/%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%237db1d8%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width%3D%2764%27%20height%3D%2760%27%20fill%3D%27url%28%23g%29%27/%3E%3Cpath%20d%3D%27M0%200H64M0%2030H64M0%2060H64M1%200V60M63%200V60%27%20stroke%3D%27%2327394a%27%20stroke-width%3D%273%27/%3E%3C/svg%3E");--tag:#27394a}
+.sk-steel{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27120%27%20height%3D%2760%27%3E%3Crect%20width%3D%27120%27%20height%3D%2760%27%20fill%3D%27%23cfd5da%27/%3E%3Cg%20stroke%3D%27%234b5560%27%20stroke-width%3D%273%27%20fill%3D%27none%27%3E%3Cpath%20d%3D%27M0%201.5H120M0%2058.5H120M1.5%200V60M118.5%200V60%27/%3E%3Cpath%20d%3D%27M0%200L120%2060M120%200L0%2060%27%20stroke-width%3D%272%27%20opacity%3D%27.55%27/%3E%3C/g%3E%3C/svg%3E");--tag:#4b5560}
+.sk-roof{background:linear-gradient(#2c2c2c,#2c2c2c) top/100% 10px no-repeat,repeating-linear-gradient(90deg,#3d4a57 0 26px,#5a6b7c 26px 28px),#3d4a57;border-top:4px solid #ff6a13;--tag:#ff6a13}
+.blk.next{background:transparent;border:2px dashed var(--acc);box-shadow:none;--tag:#ff6a13;margin-bottom:6px}
+.blk.next .bx{background:rgba(5,5,5,.85);color:var(--ink)}
+.blk.next::before{content:"";position:absolute;left:50%;bottom:100%;width:2px;height:34px;background:var(--ink)}
+.go .blk.next{animation:drop .9s cubic-bezier(.45,0,.55,1) var(--d) forwards,swing 3.2s ease-in-out calc(var(--d) + .9s) infinite;transform-origin:50% -34px}
+@keyframes swing{0%,100%{opacity:1;transform:rotate(0)}25%{transform:rotate(1.2deg)}75%{transform:rotate(-1.2deg)}}
+.ground{height:16px;background:repeating-linear-gradient(45deg,#3a2a1c 0 6px,#2a1e14 6px 12px);margin-top:-6px}
+.tower{gap:4px;border-bottom:0}
+@media(max-width:480px){.blk .bx{grid-template-columns:1fr}}
+.pre .blk{opacity:0;transform:translateY(-110vh)}
+.go .blk{animation:drop .9s cubic-bezier(.45,0,.55,1) var(--d) forwards}
+@keyframes drop{0%{opacity:1;transform:translateY(-110vh)}72%{transform:translateY(8px)}86%{transform:translateY(-4px)}100%{opacity:1;transform:none}}
+@media(max-width:860px){.ab{grid-template-columns:1fr}.blk{width:100%!important}}
+@media(max-width:480px){.blk{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){:root:not(.motion) .pre .blk{opacity:1;transform:none}}
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:36px}
+.sk b{display:block;margin-bottom:6px}
+.sk p{margin:0;color:var(--soft)}
+@media(max-width:760px){.job{grid-template-columns:1fr}.sk{grid-template-columns:1fr}}
+</style>
+<section id="about" class="screen about"><div class="in">
+  <div class="ab">
+    <div>
+      <h2>About</h2>
+      <p class="lede">I started as an architect, drawing buildings. Every job since has added a layer: estimating, coordinating sites, running projects, and now studying construction management. Here is my career built the way a building goes up, from foundation to roof, with the next floor already on the crane.</p>
+      <button type="button" class="replay" id="replay">Watch it build again</button>
+    </div>
+    <div class="site">
+      <svg class="crane" viewBox="0 0 260 90" aria-hidden="true"><path d="M30 90V8M22 90V8M22 8h8M10 16h240M30 8l220 8M30 8L10 16M22 20l8 8M22 36l8 8M22 52l8 8M22 68l8 8M30 28l-8 8M30 44l-8 8M30 60l-8 8M30 76l-8 8"/><path d="M190 16v46"/><path d="M182 62h16v8h-16z"/></svg>
+      <div class="tower" id="tower">
+      <div class="blk sk-found" style="--w:100%;--d:0.00s"><span class="stg">Foundation</span><div class="bx"><span class="y">Sep 2019 – Jul 2024</span><div><b>Bachelor of Architecture · JNAFAU, Hyderabad</b><p>Won the G-Sen Trophy (Eco 2.0) and reached the Mohammed Shaheer Landscape Trophy finals, each against 100 teams; thesis on a craft village near Ramappa Temple.</p><p class="gave">Gave me: how buildings are designed, drawn and put together.</p></div></div></div>
+      <div class="blk sk-frame" style="--w:96%;--d:0.55s"><span class="stg">Columns and slab</span><div class="bx"><span class="y">Jul 2023 – Jan 2024</span><div><b>Architectural Intern, Cost Estimating · Finger 6 Architects</b><p>Unity Mall estimate (~$19.6M), AP Secretariat FF&amp;E BOQs (~$930K), brick vs. RCC options for a police training center, APCOB working drawings.</p><p class="gave">Gave me: every design decision has a cost, and I can put a number on it.</p></div></div></div>
+      <div class="blk sk-brick" style="--w:92%;--d:1.10s"><span class="stg">Brick walls</span><div class="bx"><span class="y">Aug 2024 – Jan 2026</span><div><b>Project Coordinator (Junior Architect) · Nandu Associates</b><p>8+ projects ($500K–$2M+): consultants, construction managers, general contractors and subcontractors, site safety, RFIs, submittals, document control, change orders, punch lists and closeout, bid comparisons, a phased renovation inside an open 5-star hotel, 8% saved through value engineering.</p><p class="gave">Gave me: site coordination, one package and one vendor at a time.</p></div></div></div>
+      <div class="blk sk-glass" style="--w:88%;--d:1.65s"><span class="stg">Glazing</span><div class="bx"><span class="y">Jan 2026 – Aug 2026</span><div><b>Project Manager · Independent Practice</b><p>Scope, schedule, budget, contracts and clients for 3 concurrent projects ($50K–$150K), all delivered on time and within budget.</p><p class="gave">Gave me: full ownership of a project, start to finish.</p></div></div></div>
+      <div class="blk sk-steel" style="--w:84%;--d:2.20s"><span class="stg">Steel frame, new floor</span><div class="bx"><span class="y">Fall 2026</span><div><b>M.S. Construction Management · NYU Tandon</b><p>Project Manager on the Helmsley adaptive reuse, Team 3 PM and compiler on the Creedmoor estimate, integration lead on a 507-activity P6 schedule, Advocacy Commissioner on the Graduate Student Council.</p><p class="gave">Gave me: formal CM tools (P6, CostX, project controls) and the US industry.</p></div></div></div>
+      <div class="blk sk-roof" style="--w:80%;--d:2.75s"><span class="stg">Roof</span><div class="bx"><span class="y">Starting Jan 2027</span><div><b>Graduate Project Assistant · NYU Tandon CPTS</b><p>Space planning databases, test fits, drawing reviews and presentations for the Dean's office.</p><p class="gave">Gave me: working inside an owner's capital planning team.</p></div></div></div>
+      <div class="blk next" style="--w:72%;--d:3.30s"><span class="stg">Next floor</span><div class="bx"><span class="y">2027 →</span><div><b>Project engineer · assistant project manager</b><p>Ready to build, in New York.</p></div></div></div>
+      </div>
+      <div class="ground" aria-hidden="true"></div>
+    </div>
+  </div>
+  <div class="sk">
+    <div><b>Software</b><p>Primavera P6, MS Project, Procore, Bluebeam Revu, CostX, AutoCAD, Revit, SketchUp, MS Office</p></div>
+    <div><b>Education</b><p>M.S. Construction Management, NYU Tandon, expected May 2028<br>B.Arch, JNAFAU, Hyderabad, Jul 2024</p></div>
+    <div><b>Certifications and leadership</b><p>OSHA 30-Hour · member of CMAA and DBIA · Advocacy Commissioner, NYU Tandon Graduate Student Council</p></div>
+  </div>
+</div></section>
+
+<style>
+.beyond{border-top:5px solid var(--line);padding:clamp(48px,7vw,96px) max(5vw,16px);scroll-snap-align:start}
+.beyond .in{max-width:1240px;margin:0 auto}
+.beyond h2{font-size:clamp(32px,5vw,52px)}
+.beyond .lead{color:#dcdcd8;font-size:18px;max-width:46em;margin:14px 0 30px}
+.hobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.hob{border:3px solid var(--line);padding:18px}
+.hob h3{font-size:20px;color:var(--acc)}
+.hob>p{margin:4px 0 12px;color:var(--soft);font-size:15px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px}
+.tiles figure{margin:0;position:relative;aspect-ratio:1;overflow:hidden;background:#111}
+.tiles img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.tiles figure:hover img{transform:scale(1.06)}
+.tiles figcaption{position:absolute;inset:auto 0 0 0;background:linear-gradient(transparent,rgba(0,0,0,.8));color:#fff;font-size:12px;line-height:1.25;padding:16px 6px 5px}
+@media(max-width:760px){.hobs{grid-template-columns:1fr}}
+</style>
+<section id="beyond" class="beyond"><div class="in">
+  <h2>Beyond architecture</h2>
+  <p class="lead">Outside work I paint, make models, design clothes, take photographs, travel, bake and ride. Each one feeds back into how I see and build spaces: proportion from painting, patience from model making, and an eye for old buildings from every trip.</p>
+  <div class="hobs">
+    <div class="hob"><h3>Photography and travel</h3><p>Heritage, skylines and landscapes I photograph on the road.</p><div class="tiles"><figure><img src="img/me-photo-qutub.jpg" alt="Qutub Minar, Delhi" loading="lazy"><figcaption>Qutub Minar, Delhi</figcaption></figure><figure><img src="img/me-photo-clock.jpg" alt="Clock tower" loading="lazy"><figcaption>Clock tower</figcaption></figure><figure><img src="img/me-photo-facade.jpg" alt="Heritage facade" loading="lazy"><figcaption>Heritage facade</figcaption></figure><figure><img src="img/me-photo-lake.jpg" alt="Lake view" loading="lazy"><figcaption>Lake view</figcaption></figure><figure><img src="img/me-trav-haveli.jpg" alt="Old haveli" loading="lazy"><figcaption>Old haveli</figcaption></figure><figure><img src="img/me-trav-arches.jpg" alt="Colonnade" loading="lazy"><figcaption>Colonnade</figcaption></figure><figure><img src="img/me-trav-gate.jpg" alt="Heritage gateway" loading="lazy"><figcaption>Heritage gateway</figcaption></figure><figure><img src="img/me-trav-snow.jpg" alt="In the snow" loading="lazy"><figcaption>In the snow</figcaption></figure></div></div>
+    <div class="hob"><h3>Painting and sketching</h3><p>Watercolours, acrylics and pencil studies.</p><div class="tiles"><figure><img src="img/me-paint-house.jpg" alt="Acrylic: house by the lake" loading="lazy"><figcaption>Acrylic: house by the lake</figcaption></figure><figure><img src="img/me-paint-head.jpg" alt="Colour study" loading="lazy"><figcaption>Colour study</figcaption></figure><figure><img src="img/me-paint-face.jpg" alt="Pencil portrait study" loading="lazy"><figcaption>Pencil portrait study</figcaption></figure><figure><img src="img/me-paint-temple.jpg" alt="Temple sketch" loading="lazy"><figcaption>Temple sketch</figcaption></figure><figure><img src="img/me-paint-trees.jpg" alt="Winter trees" loading="lazy"><figcaption>Winter trees</figcaption></figure></div></div>
+    <div class="hob"><h3>Model making</h3><p>Physical models, from parametric lattices to site terrain.</p><div class="tiles"><figure><img src="img/me-models-eco2.jpg" alt="Eco 2.0 live model: dome interior" loading="lazy"><figcaption>Eco 2.0 model: dome interior</figcaption></figure><figure><img src="img/me-models-eco1.jpg" alt="Eco 2.0 live model: housing ring" loading="lazy"><figcaption>Eco 2.0 model: housing ring</figcaption></figure><figure><img src="img/me-models-eco3.jpg" alt="Eco 2.0 live model: pod facade" loading="lazy"><figcaption>Eco 2.0 model: pod facade</figcaption></figure><figure><img src="img/me-models-lattice.jpg" alt="Lattice form" loading="lazy"><figcaption>Lattice form</figcaption></figure><figure><img src="img/me-models-wood.jpg" alt="Timber lattice" loading="lazy"><figcaption>Timber lattice</figcaption></figure><figure><img src="img/me-models-fold.jpg" alt="Folded paper study" loading="lazy"><figcaption>Folded paper study</figcaption></figure><figure><img src="img/me-models-terrain.jpg" alt="Terrain model" loading="lazy"><figcaption>Terrain model</figcaption></figure><figure><img src="img/me-models-site.jpg" alt="Site model" loading="lazy"><figcaption>Site model</figcaption></figure></div></div>
+    <div class="hob"><h3>Fashion</h3><p>Wearable sculpture and costume design.</p><div class="tiles"><figure><img src="img/me-fash-1.jpg" alt="Paper-wing garment" loading="lazy"><figcaption>Paper-wing garment</figcaption></figure><figure><img src="img/me-fash-2.jpg" alt="Paper-wing garment, back" loading="lazy"><figcaption>Paper-wing garment, back</figcaption></figure></div></div>
+    <div class="hob"><h3>Baking and sports</h3><p>Weekend bakes, horse riding and staying active.</p><div class="tiles"><figure><img src="img/me-bake-cake.jpg" alt="Blueberry cake" loading="lazy"><figcaption>Blueberry cake</figcaption></figure><figure><img src="img/me-sport-riding.jpg" alt="Horse riding" loading="lazy"><figcaption>Horse riding</figcaption></figure></div></div>
+    <div class="hob"><h3>Heritage documentation</h3><p>Measured sheets and studies of historic buildings.</p><div class="tiles"><figure><img src="img/me-sheet-temple.jpg" alt="Temple documentation sheet" loading="lazy"><figcaption>Temple documentation sheet</figcaption></figure></div></div>
+  </div>
+</div></section>
+
+<style>
+footer{border-top:5px solid var(--line);scroll-snap-align:start;padding:clamp(48px,7vw,96px) max(5vw,16px) 96px}
+footer .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+footer h2{font-size:clamp(32px,5vw,52px)}
+footer p{margin:10px 0 0;color:#dcdcd8;max-width:30em}
+footer .c{border:5px solid var(--line);padding:24px;display:grid;gap:10px;font-size:18px}
+footer .c a{font-weight:700;text-underline-offset:4px}
+footer .c span{color:var(--soft);font-size:14px;display:block}
+@media(max-width:760px){footer .in{grid-template-columns:1fr}}
+</style>
+<footer id="contact"><div class="in">
+  <div><h2>Let's work together</h2><p>Open to project engineer and assistant project manager roles, and to Summer 2027 internships in New York.</p></div>
+  <div class="c">
+    <div><span>Email</span><a href="mailto:vb2735@nyu.edu">vb2735@nyu.edu</a></div>
+    <div><span>Phone</span>(347) 524-9709</div>
+    <div><span>LinkedIn</span><a href="https://www.linkedin.com/in/veda-samshritha" target="_blank" rel="noopener">linkedin.com/in/veda-samshritha</a></div>
+  </div>
+</div></footer>
+
+<script>
+{
+  for (const g of document.querySelectorAll('[data-g]')) {
+    const tr = g.querySelector('.track'), figs = [...tr.children], out = g.querySelector('output');
+    const p = g.querySelector('[data-p]'), n = g.querySelector('[data-n]');
+    let i = 0;
+    const show = () => { out.textContent = (figs[i].dataset.c || '') + (figs.length > 1 ? '  ·  ' + (i + 1) + ' / ' + figs.length : ''); p.disabled = n.disabled = figs.length < 2; p.style.visibility = n.style.visibility = figs.length < 2 ? 'hidden' : ''; };
+    const go = k => { g.querySelectorAll('video').forEach(v => v.pause()); i = (k + figs.length) % figs.length; tr.scrollTo({ left: figs[i].offsetLeft - tr.offsetLeft, behavior: 'smooth' }); show(); };
+    p.addEventListener('click', () => go(i - 1));
+    n.addEventListener('click', () => go(i + 1));
+    g.tabIndex = -1;
+    g.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') go(i - 1); if (e.key === 'ArrowRight') go(i + 1); });
+    let t;
+    tr.addEventListener('scroll', () => { clearTimeout(t); t = setTimeout(() => { const k = Math.round(tr.scrollLeft / tr.clientWidth); if (k !== i && figs[k]) { i = k; show(); } }, 80); });
+    show();
+  }
+}
+
+{
+  const tw = document.getElementById('tower'), sec = document.getElementById('about'), rb = document.getElementById('replay');
+  const still = false;
+  if (tw) {
+    const play = () => { document.documentElement.classList.add('motion'); tw.classList.add('pre'); tw.classList.remove('go'); void tw.offsetWidth; tw.classList.add('go'); };
+    rb.addEventListener('click', play);
+    if (!still && 'IntersectionObserver' in window) {
+      tw.classList.add('pre');
+      const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { play(); io.disconnect(); } }, { threshold: 0.25 });
+      io.observe(sec);
+    }
+  }
+}
+</script>
+<script src="d3.min.js"></script>
+<script>
+{
+  const cv=document.getElementById('globe');
+  if(cv && window.d3){
+    const ctx=cv.getContext('2d'), S=400, R=192;
+    const hyd=[78.47,17.39], ny=[-74.0,40.71];
+    const proj=d3.geoOrthographic().scale(R).translate([S/2,S/2]).clipAngle(90);
+    const path=d3.geoPath(proj,ctx), grat=d3.geoGraticule10();
+    const interp=d3.geoInterpolate(hyd,ny);
+    const still=false;
+    let land=null;
+    fetch('land.json').then(r=>r.json()).then(j=>{land=j;start();}).catch(()=>{start();});
+    function draw(t){
+      // t: 0..1 progress of the trip
+      const c=interp(Math.min(t,1)*0.9+0.05);
+      proj.rotate([-c[0], -c[1]*0.6]);
+      ctx.clearRect(0,0,S,S);
+      ctx.beginPath(); path({type:'Sphere'}); ctx.fillStyle='#0d1a2b'; ctx.fill();
+      ctx.beginPath(); path(grat); ctx.strokeStyle='rgba(255,255,255,.08)'; ctx.lineWidth=1; ctx.stroke();
+      if(land){ctx.beginPath(); path(land); ctx.fillStyle='#e9e6df'; ctx.fill();}
+      ctx.beginPath(); path({type:'Sphere'}); ctx.strokeStyle='#f4f4f2'; ctx.lineWidth=3; ctx.stroke();
+      const n=60, k=Math.max(1,Math.round(n*Math.min(t,1)));
+      const line={type:'LineString',coordinates:d3.range(k+1).map(i=>interp(i/n*Math.min(t,1)*n/k*k/n))};
+      line.coordinates=d3.range(k+1).map(i=>interp(i/k*Math.min(t,1)));
+      ctx.beginPath(); path(line); ctx.strokeStyle='#ff6a13'; ctx.lineWidth=3; ctx.setLineDash([7,5]); ctx.stroke(); ctx.setLineDash([]);
+      const dot=(p,col,r)=>{const xy=proj(p); if(!xy) return; const vis=d3.geoDistance(p,[-proj.rotate()[0],-proj.rotate()[1]])<Math.PI/2; if(!vis) return; ctx.beginPath(); ctx.arc(xy[0],xy[1],r,0,7); ctx.fillStyle=col; ctx.fill(); ctx.lineWidth=2; ctx.strokeStyle='#050505'; ctx.stroke();};
+      dot(hyd,'#f4f4f2',7); dot(ny,'#ff6a13',7);
+      if(t<1) dot(interp(Math.min(t,1)),'#ff6a13',5);
+    }
+    function start(){
+      if(still){draw(1); const btn=document.getElementById('gplay'); btn.hidden=false; btn.addEventListener('click',()=>{btn.hidden=true; document.documentElement.classList.add('motion'); loop();}); return;}
+      loop();
+    }
+    function loop(){
+      const dur=4200, hold=2200; let t0=null;
+      const io=new IntersectionObserver(es=>{run=es[0].isIntersecting;},{threshold:.1}); let run=true; io.observe(cv);
+      function frame(ts){
+        if(t0===null) t0=ts;
+        if(run){const e=(ts-t0)%(dur+hold); const t=Math.min(e/dur,1); draw(d3.easeCubicInOut(t));}
+        requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+    }
+  }
+}
+</script>
+</body>
+</html>
